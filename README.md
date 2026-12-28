@@ -64,3 +64,7 @@ Every folder has a `run-card.json` with five lines: owner, pass mark, stops at, 
 - **Microsoft Agent Framework** keeps its group chat in a separate package, `agent-framework-orchestrations`. It passes other speakers' words as assistant messages, which some models refuse at the end of a request, so 05 rewrites them.
 - **LlamaIndex** steps subscribe by event type. In 08 the router itself drops the unmatched alert; the framework is not at fault.
 - **Mastra** has its own memory package. 09 keeps each agent's history in a plain array to stay small.
+
+## Licence
+
+[MIT](LICENSE).
