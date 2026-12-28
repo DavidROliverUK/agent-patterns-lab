@@ -1,0 +1,61 @@
+{
+ "demo": "05-group-chat-microsoft",
+ "second": "langgraph",
+ "run_id": "chat-my74esfq",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Chief architect",
+  "pass_mark": "One recorded decision with a name on it",
+  "stops_at": "6 turns",
+  "may_do": "Give advice only",
+  "trace": "chat"
+ },
+ "model_calls": 6,
+ "outcome": "the chat ended; nobody was asked to decide",
+ "facts": {
+  "messages": 6,
+  "readings": 12,
+  "first_positions": {
+   "engineer": "BUY",
+   "accountant": "BUY",
+   "operations": "BUY"
+  },
+  "final_positions": {
+   "engineer": "UNSURE",
+   "accountant": "UNSURE",
+   "operations": "UNSURE"
+  },
+  "finished": true
+ },
+ "events": [
+  {
+   "who": "engineer",
+   "text": "BUY, but only if the vendor can handle split shifts through configuration or a workaround that staff will actually use; otherwise you'd be running a fifth of your team through a tool that doesn't match how they work. Before signing, ask the vendor for a demo of split-shift booking with one of those staff members in the room, and get the answer in writing."
+  },
+  {
+   "who": "accountant",
+   "text": "BUY, since over three years the license ($90k) roughly equals the build ($90k) before build maintenance, and buying is live in weeks instead of six months. But only if the vendor confirms split shifts in writing, because if it can't, we'd pay for the license and still build, which would cost $120k or more."
+  },
+  {
+   "who": "operations",
+   "text": "BUY, since a 6-month build misses the summer window no matter what, but only if the vendor confirms split-shift support in writing or a workaround passes a pilot with affected staff inside the 4-week timeline. If neither holds, I'd say UNSURE and plan a manual process for the split-shift fifth of staff while we negotiate, rather than switching to a build that can't go live in time."
+  },
+  {
+   "who": "engineer",
+   "text": "UNSURE for now: buying is the better bet only if the vendor confirms split-shift support in writing or a workaround passes a pilot with affected staff within the 4-week window. Until then, plan a manual process for the split-shift fifth of staff so the summer window isn't at risk, and don't commit to the 6-month build as a fallback."
+  },
+  {
+   "who": "accountant",
+   "text": "UNSURE: buying is still the cheapest option over three years ($90k license vs. $90k build plus maintenance), but only if the vendor confirms split-shift support in writing or a pilot passes within 4 weeks. Until then, cap the manual workaround's cost and don't pre-commit the $90k build, since a failed buy followed by a build would cost $120k or more."
+  },
+  {
+   "who": "operations",
+   "text": "UNSURE: buying remains the favored path if the vendor confirms split-shift support in writing or a pilot with affected staff passes within the 4-week window. Until then, we run a capped manual process for the split-shift fifth of staff and don't commit the $90k build, since a 6-month build misses the summer regardless."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "the chat ended; nobody was asked to decide"
+  }
+ ]
+}

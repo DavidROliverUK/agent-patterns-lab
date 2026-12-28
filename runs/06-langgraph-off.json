@@ -1,0 +1,51 @@
+{
+ "demo": "06-blackboard-ai-sdk",
+ "second": "langgraph",
+ "run_id": "board-my74esqg",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Support operations lead",
+  "pass_mark": "Every ticket on the board is done",
+  "stops_at": "12 seconds, or an empty board",
+  "may_do": "Set a ticket category",
+  "trace": "board"
+ },
+ "model_calls": 5,
+ "outcome": "the whole run waited on one agent",
+ "facts": {
+  "work_finished": 5,
+  "answers_returned": 0,
+  "seconds": 12
+ },
+ "events": [
+  {
+   "who": "worker",
+   "text": "takes ticket 2, then stops responding"
+  },
+  {
+   "who": "worker",
+   "text": "ticket 4 -> product fault"
+  },
+  {
+   "who": "worker",
+   "text": "ticket 6 -> billing"
+  },
+  {
+   "who": "worker",
+   "text": "ticket 3 -> billing"
+  },
+  {
+   "who": "worker",
+   "text": "ticket 5 -> how-to"
+  },
+  {
+   "who": "worker",
+   "text": "ticket 1 -> delivery"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "the whole run waited on one agent"
+  }
+ ]
+}

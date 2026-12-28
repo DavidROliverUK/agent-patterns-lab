@@ -10,8 +10,11 @@ def gateway():
 
 
 class Run:
-    def __init__(self, file: str):
-        self.dir = Path(file).resolve().parent
+    def __init__(self, file: str, number: str = "", second: str = ""):
+        """`number` and `second` are set by second versions, e.g. Run(__file__, "07", "crewai")."""
+        self.dir, self.second = Path(file).resolve().parent, second
+        if second:
+            self.dir = next(self.dir.parent.glob(f"{number}-*"))
         self.card = json.loads((self.dir / "run-card.json").read_text())
         blank = [k for k in LINES if not self.card.get(k, "").strip()]
         if blank:
@@ -35,8 +38,8 @@ class Run:
         self.say("OUTCOME", outcome)
         out = self.dir.parent / "runs"
         if not os.environ.get("LAB_NO_SAVE"):
-          out.mkdir(exist_ok=True)
-          (out / f"{self.dir.name[:2]}-{self.mode}.json").write_text(json.dumps(
-            {"demo": self.dir.name, "run_id": self.id, "mode": self.mode, "model": gateway()[2], "card": self.card,
-             "model_calls": self.model_calls, "outcome": outcome, "facts": facts, "events": self.events}, indent=1, ensure_ascii=False))
+            out.mkdir(exist_ok=True)
+            (out / f"{self.dir.name[:2]}{'-' + self.second if self.second else ''}-{self.mode}.json").write_text(json.dumps(
+                {"demo": self.dir.name, "second": self.second, "run_id": self.id, "mode": self.mode, "model": gateway()[2], "card": self.card,
+                 "model_calls": self.model_calls, "outcome": outcome, "facts": facts, "events": self.events}, indent=1, ensure_ascii=False))
         print(json.dumps({"outcome": outcome, "model_calls": self.model_calls, **facts}, ensure_ascii=False))

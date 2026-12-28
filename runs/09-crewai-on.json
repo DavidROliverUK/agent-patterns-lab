@@ -1,0 +1,42 @@
+{
+ "demo": "09-agent-teams-mastra",
+ "second": "crewai",
+ "run_id": "team-1a2bc25490e",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Customer platform owner",
+  "pass_mark": "Each area's test and the join test pass",
+  "stops_at": "One change per area",
+  "may_do": "Change the shared customer record in test",
+  "trace": "team"
+ },
+ "model_calls": 2,
+ "outcome": "release held at the join",
+ "facts": {
+  "own_tests_passed": 2,
+  "broken_at_the_join": [
+   "orders"
+  ],
+  "final_phone": "02079460018",
+  "released": false
+ },
+ "events": [
+  {
+   "who": "orders",
+   "text": "writes phone +442079460018; own test passes"
+  },
+  {
+   "who": "billing",
+   "text": "writes phone 02079460018; own test passes"
+  },
+  {
+   "who": "JOIN TEST",
+   "text": "orders no longer works; release held for Customer platform owner"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "release held at the join"
+  }
+ ]
+}

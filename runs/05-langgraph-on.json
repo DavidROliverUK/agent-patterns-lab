@@ -1,0 +1,65 @@
+{
+ "demo": "05-group-chat-microsoft",
+ "second": "langgraph",
+ "run_id": "chat-my74esc0",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Chief architect",
+  "pass_mark": "One recorded decision with a name on it",
+  "stops_at": "6 turns",
+  "may_do": "Give advice only",
+  "trace": "chat"
+ },
+ "model_calls": 6,
+ "outcome": "arguments handed to a named decider",
+ "facts": {
+  "messages": 6,
+  "readings": 12,
+  "first_positions": {
+   "engineer": "BUILD",
+   "accountant": "UNSURE",
+   "operations": "BUY"
+  },
+  "final_positions": {
+   "engineer": "BUILD",
+   "accountant": "BUILD",
+   "operations": "BUILD"
+  },
+  "finished": false
+ },
+ "events": [
+  {
+   "who": "engineer",
+   "text": "BUILD or BUY? I'd lean BUY for the 4-week launch, but only if the vendor can be shown to handle split shifts, because a calendar that can't is a non-starter for a fifth of staff. If it can't, I'd say BUILD, since a workaround would likely cost us the savings and frustrate those staff."
+  },
+  {
+   "who": "accountant",
+   "text": "UNSURE: over three years, buying costs about 90k and building costs 90k, so the decision turns on whether the vendor handles split shifts. If it does, BUY for the faster launch; if not, BUILD, since a workaround's cost is unpriced and would likely erase the savings."
+  },
+  {
+   "who": "operations",
+   "text": "BUY, but only if the vendor can demonstrably handle split shifts, since a calendar that can't would exclude a fifth of staff. If it can't, BUILD, because the 6-month delay is the cost of getting split shifts right."
+  },
+  {
+   "who": "engineer",
+   "text": "BUILD, since the vendor reportedly can't handle split shifts, and a workaround would likely cost us the savings and frustrate a fifth of staff. The 6-month delay is worth it if the vendor can't close that gap, but if they can show a working split-shift setup, I'd switch to BUY."
+  },
+  {
+   "who": "accountant",
+   "text": "BUILD: over three years both options cost about 90k, and the vendor cannot do split shifts, so a workaround for a fifth of staff would add unpriced cost that likely erases any savings from buying. The 6-month delay is worth it unless the vendor can show a working split-shift setup, which would make BUY the cheaper faster option."
+  },
+  {
+   "who": "operations",
+   "text": "BUILD, since the vendor reportedly can't handle split shifts, and a workaround would erase the savings while frustrating a fifth of staff. Before committing to six months, get the vendor's split-shift capability confirmed in writing or in a live demo, because if they can show it, BUY gets us live before summer."
+  },
+  {
+   "who": "DECISION",
+   "text": "waiting for Chief architect"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "arguments handed to a named decider"
+  }
+ ]
+}

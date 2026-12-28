@@ -1,0 +1,34 @@
+{
+ "demo": "01-sequential-crewai",
+ "second": "langgraph",
+ "run_id": "seq-my74eo8g",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Accounts payable manager",
+  "pass_mark": "Invoice total equals purchase order total",
+  "stops_at": "First failed gate",
+  "may_do": "Pay one invoice",
+  "trace": "seq"
+ },
+ "model_calls": 2,
+ "outcome": "stopped at the gate",
+ "facts": {
+  "paid_gbp": 0,
+  "gate_fired": true
+ },
+ "events": [
+  {
+   "who": "checker",
+   "text": "The invoice total of £1,420 is £180 higher than the purchase order total of £1,240, so the invoice exceeds the approved amount and should be checked before payment."
+  },
+  {
+   "who": "GATE",
+   "text": "invoice 1420 but order 1240; sent to Accounts payable manager"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "stopped at the gate"
+  }
+ ]
+}

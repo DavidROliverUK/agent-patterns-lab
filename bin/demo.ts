@@ -1,9 +1,12 @@
-// Usage: bin/with-gateway bun run demo <01..09> [on|off]
+// Usage: bin/with-gateway bun run demo <01..09>[b] [on|off]     "b" is the second version, e.g. 01b
 import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-const [nn, mode = "on"] = process.argv.slice(2), root = join(import.meta.dir, "..");
-const d = readdirSync(root).find((x) => nn && x.startsWith(`${nn}-`));
-if (!d) { console.error("usage: bun run demo <01..09> [on|off]"); process.exit(2); }
-const dir = join(root, d);
-const cmd = existsSync(join(dir, "main.ts")) ? ["bun", "run", join(dir, "main.ts"), mode] : ["uv", "run", "--frozen", "--project", dir, "python", join(dir, "main.py"), mode];
+const [which = "", mode = "on"] = process.argv.slice(2), root = join(import.meta.dir, ".."), nn = which.slice(0, 2);
+const dirs = readdirSync(root), files = which.endsWith("b")
+  ? dirs.filter((d) => d.startsWith("second-")).flatMap((d) => [join(root, d, `${nn}.ts`), join(root, d, `s${nn}.py`)])
+  : dirs.filter((d) => nn && d.startsWith(`${nn}-`)).flatMap((d) => [join(root, d, "main.ts"), join(root, d, "main.py")]);
+const file = files.find(existsSync);
+if (!file) { console.error("usage: bun run demo <01..09>[b] [on|off]"); process.exit(2); }
+const dir = join(file, "..");
+const cmd = file.endsWith(".ts") ? ["bun", "run", file, mode] : ["uv", "run", "--frozen", "--project", dir, "python", file, mode];
 process.exit(await Bun.spawn(cmd, { cwd: dir, stdio: ["inherit", "inherit", "inherit"] }).exited);

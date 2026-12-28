@@ -1,6 +1,6 @@
 # Agent patterns lab
 
-Nine ways to coordinate AI agents, each built in the framework that suits it, each run twice: once with the pattern's control in place and once without. Companion to the "Agent Patterns" articles.
+Nine ways to coordinate AI agents, each built in two different ways, each run with the pattern's control in place and then without it. Companion to the "Agent Patterns" articles.
 
 Built 2026-12-28. Versions are pinned in each folder.
 
@@ -16,16 +16,30 @@ Built 2026-12-28. Versions are pinned in each folder.
 | 08 | Message bus | LlamaIndex Workflows 0.14.25 | A tray for unclaimed events | An alert vanishes and the run reports success |
 | 09 | Agent teams | Mastra 1.82.0 | A test at the join, owned by neither team | Every team's test passes and the whole is broken |
 
+## The second versions
+
+The same nine patterns, the same data and the same controls, built another way. Add `b` to the number.
+
+| # | Built with | Where |
+|---|---|---|
+| 01b, 02b, 04b, 05b, 06b, 07b | LangGraph 1.7.3 | `second-langgraph/` |
+| 03b, 09b | CrewAI 1.15.40 | `second-crewai/` |
+| 08b | SQLite, no agent framework | `second-plain/` |
+
+Results side by side are in [SERIES.md](SERIES.md).
+
 ## Run it
 
 Needs [Bun](https://bun.sh), [uv](https://docs.astral.sh/uv/) and any OpenAI-compatible chat-completions endpoint that supports tool calls and JSON schema.
 
 ```sh
 export GATEWAY_BASE_URL=... GATEWAY_API_KEY=... GATEWAY_MODEL=...
-(cd 02-handoff-openai-agents && bun install)   # TypeScript folders only: 02, 03, 06, 09
+(cd 02-handoff-openai-agents && bun install)   # TypeScript folders only: 02, 03, 06, 09, second-langgraph
 bun run demo 07 on        # control in place
 bun run demo 07 off       # control removed
+bun run demo 07b off      # the second version
 bun run repeat 10 07:off  # ten times, counting the outcomes
+PANEL_JSON=1 LAB_LABEL=json bun run repeat 20 07b:off   # the same panel, answering in JSON
 ```
 
 On the author's Mac, put `bin/with-gateway` in front: it reads the key from the Keychain for that one process.

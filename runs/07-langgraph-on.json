@@ -1,0 +1,46 @@
+{
+ "demo": "07-panel-google-adk",
+ "second": "langgraph",
+ "run_id": "panel-my74evik",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Claims lead",
+  "pass_mark": "Four of five judges agree",
+  "stops_at": "One round",
+  "may_do": "Recommend, never pay",
+  "trace": "panel"
+ },
+ "model_calls": 5,
+ "outcome": "refuse, by 4 votes to 1",
+ "facts": {
+  "pay": 1,
+  "refuse": 4
+ },
+ "events": [
+  {
+   "who": "fairness",
+   "text": "pay: A reasonable customer would expect theft cover to apply here: the phone was within sight and four metres away while they ordered at the counter, so it was arguably not truly unattended, the theft was reported to police within the hour, and the customer has a nine-year claim-free record."
+  },
+  {
+   "who": "fraud",
+   "text": "refuse: The phone was left on a cafe table while the customer was about four metres away, which fits the policy's exclusion for items left unattended, though the prompt police report and clean nine-year claims history are mild points in the customer's favour."
+  },
+  {
+   "who": "ombudsman",
+   "text": "refuse: The phone was left on a cafe table while the customer was about four metres away at the counter, which a reasonable ombudsman would likely treat as leaving it unattended, so the policy's unattended-item exclusion probably applies despite the prompt police report and clean claims history."
+  },
+  {
+   "who": "precedent",
+   "text": "refuse: The policy excludes theft of items left unattended, and the phone was left on a cafe table while the customer was about four metres away ordering, so treating this like prior unattended-item theft cases means refusing, despite the prompt police report and clean nine-year claims history."
+  },
+  {
+   "who": "wording",
+   "text": "refuse: The policy excludes theft where the item was left unattended, and the phone was left on a cafe table while the customer was about four metres away ordering at the counter, which is most plausibly unattended under the exact wording; the prompt police report and clean claims history do not alter that exclusion."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "refuse, by 4 votes to 1"
+  }
+ ]
+}

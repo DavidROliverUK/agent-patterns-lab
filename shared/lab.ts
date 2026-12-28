@@ -1,12 +1,16 @@
 // The run card and the trace, shared by the TypeScript demos. shared/lab.py is the same thing in Python.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
+import { readdirSync } from "node:fs";
 
 const LINES = ["owner", "pass_mark", "stops_at", "may_do", "trace"] as const;
 export type Card = Record<(typeof LINES)[number], string>;
 export const gateway = { baseURL: process.env.GATEWAY_BASE_URL!, apiKey: process.env.GATEWAY_API_KEY!, model: process.env.GATEWAY_MODEL ?? "fast" };
 
-export function start(dir: string) {
+/** `second` is set by second versions, e.g. start("01", "langgraph"): same run card, separate results file. */
+export function start(where: string, second = "") {
+  const root = join(import.meta.dir, "..");
+  const dir = second ? join(root, readdirSync(root).find((d) => d.startsWith(`${where}-`))!) : where;
   const card = JSON.parse(readFileSync(join(dir, "run-card.json"), "utf8")) as Card;
   const blank = LINES.filter((k) => !card[k]?.trim());
   if (blank.length) { console.error(`REFUSED: run card has no ${blank.join(", ")}`); process.exit(3); }
@@ -25,7 +29,7 @@ export function start(dir: string) {
       say("OUTCOME", outcome);
       if (!process.env.LAB_NO_SAVE) {
       const out = join(import.meta.dir, "..", "runs"); mkdirSync(out, { recursive: true });
-      writeFileSync(join(out, `${basename(dir).slice(0, 2)}-${mode}.json`), JSON.stringify({ demo: basename(dir), run_id: id, mode, model: gateway.model, card, model_calls: modelCalls, outcome, facts, events }, null, 1));
+      writeFileSync(join(out, `${basename(dir).slice(0, 2)}${second && `-${second}`}-${mode}.json`), JSON.stringify({ demo: basename(dir), second, run_id: id, mode, model: gateway.model, card, model_calls: modelCalls, outcome, facts, events }, null, 1));
       }
       console.log(JSON.stringify({ outcome, model_calls: modelCalls, ...facts }));
     },

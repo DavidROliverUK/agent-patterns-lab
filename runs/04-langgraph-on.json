@@ -1,0 +1,55 @@
+{
+ "demo": "04-verifier-pydantic-ai",
+ "second": "langgraph",
+ "run_id": "veri-my74eo8s",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Product content lead",
+  "pass_mark": "All five listed checks pass",
+  "stops_at": "3 rounds, then the content lead",
+  "may_do": "Write draft copy, never publish it",
+  "trace": "veri"
+ },
+ "model_calls": 6,
+ "outcome": "round limit reached, sent to a person",
+ "facts": {
+  "rounds": 3,
+  "approved": false,
+  "battery_life_stated": false,
+  "still_failing": [
+   "states how long the battery lasts, in hours",
+   "every fact appears in the spec sheet"
+  ]
+ },
+ "events": [
+  {
+   "who": "writer 1",
+   "text": "Light your way on every trail. The Trailhead head torch delivers 350 lumens of bright, reliable light, so you can see the path ahead on early starts and late finishes. At just 78 g, it barely registers on your head. IPX4 water resistance handles rain and sweat, and USB-C charging keeps it ready for the next walk. Your first night hike starts at 32 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours; every fact appears in the spec sheet"
+  },
+  {
+   "who": "writer 2",
+   "text": "Your first night walk starts here. The Trailhead head torch delivers 350 lumens to light the path ahead. At 78 g, it sits comfortably on your head. IPX4 water resistance stands up to splashes, and USB-C charging keeps it simple to recharge. Your first head torch costs 32 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours; every fact appears in the spec sheet"
+  },
+  {
+   "who": "writer 3",
+   "text": "Your first head torch starts here. The Trailhead delivers 350 lumens to light the path ahead, weighs 78 g, and has IPX4 water resistance for splashes. It charges via USB-C. Yours for 32 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours; every fact appears in the spec sheet"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "round limit reached, sent to a person"
+  }
+ ]
+}

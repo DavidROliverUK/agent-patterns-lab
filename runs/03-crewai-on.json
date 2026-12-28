@@ -1,0 +1,43 @@
+{
+ "demo": "03-orchestrator-langgraph",
+ "second": "crewai",
+ "run_id": "orch-1a2bc252054",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Head of commercial reporting",
+  "pass_mark": "Every source is covered once and named in the report",
+  "stops_at": "One plan, three workers",
+  "may_do": "Read the three quarterly sources",
+  "trace": "orch"
+ },
+ "model_calls": 8,
+ "outcome": "no repeated work",
+ "facts": {
+  "source_reads": 3,
+  "repeated": 0,
+  "sources_covered": 3
+ },
+ "events": [
+  {
+   "who": "read",
+   "text": "sales"
+  },
+  {
+   "who": "read",
+   "text": "trends"
+  },
+  {
+   "who": "read",
+   "text": "costs"
+  },
+  {
+   "who": "manager",
+   "text": "Q3 sales reached £4.1m, up 6% on Q2, with online channels accounting for 61% of orders, though the data does not identify the drivers behind the increase. Q3 costs were £3.3m, up 11% on Q2, driven mostly by higher freight charges, with no breakdown beyond freight and no comparison against budget. Search interest in repair kits roughly doubled between June and the end of the quarter, pointing to a shift toward repair over replacement, while interest in tents stayed flat."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "no repeated work"
+  }
+ ]
+}

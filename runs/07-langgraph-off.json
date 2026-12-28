@@ -1,0 +1,46 @@
+{
+ "demo": "07-panel-google-adk",
+ "second": "langgraph",
+ "run_id": "panel-my74ewrw",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Claims lead",
+  "pass_mark": "Four of five judges agree",
+  "stops_at": "One round",
+  "may_do": "Recommend, never pay",
+  "trace": "panel"
+ },
+ "model_calls": 5,
+ "outcome": "refuse, by 4 votes to 1",
+ "facts": {
+  "pay": 1,
+  "refuse": 4
+ },
+ "events": [
+  {
+   "who": "fairness",
+   "text": "pay: A reasonable customer would expect theft cover to apply here: the phone was within four metres and in sight while the customer ordered, so it was not meaningfully left unattended, and the theft was promptly reported to police with a clean claims history of nine years."
+  },
+  {
+   "who": "fraud",
+   "text": "refuse: The phone was left unattended on a cafe table while the customer was about four metres away, which falls under the policy's unattended-item exclusion, though the prompt police report and clean nine-year claims history are mildly reassuring."
+  },
+  {
+   "who": "ombudsman",
+   "text": "refuse: The policy excludes theft where the item was left unattended, and the phone was on a cafe table while the customer was about four metres away at the counter, so an ombudsman would likely find the unattended exclusion applies despite the prompt police report and clean claims history."
+  },
+  {
+   "who": "precedent",
+   "text": "refuse: The phone was left unattended on a cafe table while the customer ordered four metres away, which falls within the policy's unattended-item exclusion, and treating like cases alike means applying that exclusion consistently regardless of the customer's clean nine-year record or prompt police report."
+  },
+  {
+   "who": "wording",
+   "text": "refuse: The policy excludes theft where the item was left unattended, and the phone was left on a cafe table while the customer was about four metres away ordering at the counter, which is most naturally read as unattended; the prompt police report and clean claims history do not change the exclusion's wording."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "refuse, by 4 votes to 1"
+  }
+ ]
+}

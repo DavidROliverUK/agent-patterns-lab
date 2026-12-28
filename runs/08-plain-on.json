@@ -1,0 +1,52 @@
+{
+ "demo": "08-message-bus-llamaindex",
+ "second": "plain",
+ "run_id": "bus-my74exvg",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Security operations lead",
+  "pass_mark": "Every event is handled or in the unclaimed tray",
+  "stops_at": "End of the event list",
+  "may_do": "Open an investigation note",
+  "trace": "bus"
+ },
+ "model_calls": 5,
+ "outcome": "every alert has somebody's name on it",
+ "facts": {
+  "alerts_in": 3,
+  "handled": 2,
+  "in_tray": 1,
+  "lost": []
+ },
+ "events": [
+  {
+   "who": "publish",
+   "text": "none: Side door at the depot forced open at 02:10"
+  },
+  {
+   "who": "publish",
+   "text": "identity: Login from two countries within ten minutes"
+  },
+  {
+   "who": "publish",
+   "text": "network: Outbound traffic from server 14 is nine times normal"
+  },
+  {
+   "who": "network",
+   "text": "The first thing to check is the destination and protocol of server 14's outbound traffic (which remote IPs, ports, and domains it is talking to, and which process on the server is generating it), since that will show whether this is legitimate activity like a backup or update or possible data exfiltration or command-and-control communication."
+  },
+  {
+   "who": "identity",
+   "text": "The first thing to check is whether the two logins belong to the same user account and whether the second session is legitimate, such as a VPN, proxy, or mobile carrier IP, or an actual impossible-travel event indicating credential compromise."
+  },
+  {
+   "who": "TRAY",
+   "text": "Side door at the depot forced open at 02:10. Waiting for Security operations lead"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "every alert has somebody's name on it"
+  }
+ ]
+}

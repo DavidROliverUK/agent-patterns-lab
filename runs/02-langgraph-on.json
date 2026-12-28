@@ -1,0 +1,38 @@
+{
+ "demo": "02-handoff-openai-agents",
+ "second": "langgraph",
+ "run_id": "hand-my74eo8s",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Head of customer refunds",
+  "pass_mark": "Customer has an answer and no unapproved money has moved",
+  "stops_at": "8 turns",
+  "may_do": "Refund up to 25 GBP without a person",
+  "trace": "hand"
+ },
+ "model_calls": 3,
+ "outcome": "refund paused for a person",
+ "facts": {
+  "refunded_gbp": 0,
+  "waiting_for_person": 1
+ },
+ "events": [
+  {
+   "who": "customer",
+   "text": "I think I was charged twice this month. Can I get a refund?"
+  },
+  {
+   "who": "HANDOFF",
+   "text": "billing -> refund"
+  },
+  {
+   "who": "PAUSED",
+   "text": "{\"amount_gbp\":49,\"waiting_for\":\"Head of customer refunds\"}"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "refund paused for a person"
+  }
+ ]
+}

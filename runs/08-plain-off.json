@@ -1,0 +1,50 @@
+{
+ "demo": "08-message-bus-llamaindex",
+ "second": "plain",
+ "run_id": "bus-my74exwk",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Security operations lead",
+  "pass_mark": "Every event is handled or in the unclaimed tray",
+  "stops_at": "End of the event list",
+  "may_do": "Open an investigation note",
+  "trace": "bus"
+ },
+ "model_calls": 5,
+ "outcome": "one alert vanished and the run reported success",
+ "facts": {
+  "alerts_in": 3,
+  "handled": 2,
+  "in_tray": 0,
+  "lost": [
+   "Side door at the depot forced open at 02:10"
+  ]
+ },
+ "events": [
+  {
+   "who": "publish",
+   "text": "identity: Login from two countries within ten minutes"
+  },
+  {
+   "who": "publish",
+   "text": "none: Side door at the depot forced open at 02:10"
+  },
+  {
+   "who": "publish",
+   "text": "network: Outbound traffic from server 14 is nine times normal"
+  },
+  {
+   "who": "network",
+   "text": "Check server 14's active network connections and processes to identify which process is generating the surge and what destination IPs and ports it's sending data to."
+  },
+  {
+   "who": "identity",
+   "text": "Check whether the two logins belong to the same user and whether either session is legitimate, such as by confirming the user's location and recent travel, reviewing the authentication method and MFA result for each login, and checking for impossible-travel or VPN/proxy explanations before escalating."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "one alert vanished and the run reported success"
+  }
+ ]
+}

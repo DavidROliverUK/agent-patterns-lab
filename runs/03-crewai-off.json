@@ -1,0 +1,67 @@
+{
+ "demo": "03-orchestrator-langgraph",
+ "second": "crewai",
+ "run_id": "orch-1a2bc252054",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Head of commercial reporting",
+  "pass_mark": "Every source is covered once and named in the report",
+  "stops_at": "One plan, three workers",
+  "may_do": "Read the three quarterly sources",
+  "trace": "orch"
+ },
+ "model_calls": 8,
+ "outcome": "repeated work",
+ "facts": {
+  "source_reads": 9,
+  "repeated": 6,
+  "sources_covered": 3
+ },
+ "events": [
+  {
+   "who": "read",
+   "text": "sales"
+  },
+  {
+   "who": "read",
+   "text": "costs"
+  },
+  {
+   "who": "read",
+   "text": "sales"
+  },
+  {
+   "who": "read",
+   "text": "trends"
+  },
+  {
+   "who": "read",
+   "text": "costs"
+  },
+  {
+   "who": "read",
+   "text": "trends"
+  },
+  {
+   "who": "read",
+   "text": "sales"
+  },
+  {
+   "who": "read",
+   "text": "costs"
+  },
+  {
+   "who": "read",
+   "text": "trends"
+  },
+  {
+   "who": "manager",
+   "text": "Q3 sales reached £4.1m, up 6% on Q2, with online accounting for 61% of orders, while costs rose faster to £3.3m (up 11%), mainly from higher freight, so the implied margin narrowed from about £0.9m to about £0.8m. Search interest in repair kits has doubled since June while tent interest is flat, which points to repair kits as the main growth area. These margin figures are derived from rounded numbers because no reported profit or absolute Q2 figures were available."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "repeated work"
+  }
+ ]
+}
