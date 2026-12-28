@@ -11,7 +11,7 @@ Each article takes one pattern, one failure and one control, with a demo from th
 | 4 | Verifier | Agent Patterns: Who Wrote the Pass Mark? | A verifier with no standard approved incomplete copy ten times in ten | LangGraph evaluator loop |
 | 5 | Agent teams | Agent Patterns: Every Team's Tests Passed | Two green areas, one broken system | CrewAI with memory |
 | 6 | Orchestrator | Agent Patterns: One Name on the Door | A vague brief wasted six reads in nine | CrewAI hierarchical process |
-| 7 | Sequential | Agent Patterns: Was That a Control, or a Polite Model? | With no gate, only the model's judgement stood between the invoice and the bank | LangGraph with a conditional edge |
+| 7 | Sequential | Agent Patterns: Was That a Control, or a Polite Model? | With no gate, Haiku 5.5 refused to pay ten times in ten and gpt-oss 20b paid four times in four | LangGraph with a conditional edge |
 | 8 | Blackboard | Agent Patterns: Everyone's Board, Nobody's Job | One stalled claim stranded a ticket until claims could expire | Postgres with SKIP LOCKED |
 | 9 | Group chat | Agent Patterns: A Meeting With No Chair | Three agents agreed and nobody had decided | LangGraph supervisor |
 

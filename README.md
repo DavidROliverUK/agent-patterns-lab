@@ -6,7 +6,7 @@ Built 2026-12-28. Versions are pinned in each folder.
 
 | # | Pattern | Framework | The control | With it off |
 |---|---|---|---|---|
-| 01 | Sequential | CrewAI 1.15.40 | A gate in code between check and pay | Nothing but the model's judgement stops the payment |
+| 01 | Sequential | CrewAI 1.15.40 | A gate in code between check and pay | It depends on the model: Haiku 5.5 declined to pay, gpt-oss 20b paid |
 | 02 | Handoff | OpenAI Agents SDK 0.21.0 | A refund limit at the receiving agent | A question about a refund moves money |
 | 03 | Orchestrator | LangGraph 1.7.3 | Code checks the plan before workers start | Workers repeat each other's reading |
 | 04 | Generator and verifier | Pydantic AI 2.67.0 | A written pass mark, a round limit, then a person | Incomplete copy is approved first time |
