@@ -14,5 +14,6 @@ let g: any = new StateGraph(S).addNode("talk", async (s: typeof S.State) => { co
 for (const who of names) g = g.addNode(who, async (s: typeof S.State) => ({ votes: [{ who, ...(await llm.withStructuredOutput(Vote, { method: "jsonSchema" }).invoke([["system", `You are one judge of an insurance claim. Judge only from this angle: ${JUDGES[who]}. Vote pay or refuse, with a one-sentence reason.`], ["user", run.mode === "off" ? `${CLAIM}\n\nNotes of the meeting:\n${s.log.join("\n")}` : CLAIM]])) }] })).addEdge("panel", who); // the control
 const { votes, log } = await g.addEdge(START, "talk").addConditionalEdges("talk", (s: typeof S.State) => (s.log.length < 6 ? "talk" : "panel"), ["talk", "panel"]).addEdge(names, "count").addEdge("count", END).compile().invoke({});
 for (const v of votes) run.say(v.who, `${v.vote}: ${v.reason}`);
+if (votes.some((v: any) => v.vote !== "pay" && v.vote !== "refuse")) throw new Error("a judge gave no usable vote"); // silence is not a vote
 const pay = votes.filter((v: any) => v.vote === "pay").length, word = (m: string) => m.split(": ")[1]!.replace(/^[*\s]+/, "").split(/[^A-Za-z]/)[0]!.toUpperCase();
 run.finish(`${pay > 2 ? "pay" : "refuse"}, by ${Math.max(pay, 5 - pay)} votes to ${Math.min(pay, 5 - pay)}`, { pay, refuse: 5 - pay, meeting_ended: log.slice(3).map(word) });

@@ -1,4 +1,4 @@
-// Usage: bin/with-gateway bun run demo <01..09>[b] | <10a..10d> [on|off]     "b" is the second version, e.g. 01b; 10a to 10d are the combinations; 11 is human approval
+// Usage: bin/with-gateway bun run demo <01..09>[b] | <10a..10d> [on|off]     "b" is the second version, e.g. 01b; 10a to 10d are the combinations; 11 is human approval; 12 is a change of model
 import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 const [which = "", mode = "on"] = process.argv.slice(2), root = join(import.meta.dir, ".."), nn = which.slice(0, 2);

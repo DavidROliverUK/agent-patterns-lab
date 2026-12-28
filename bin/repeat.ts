@@ -11,7 +11,7 @@ await Promise.all(Array.from({ length: Number(process.env.LAB_PARALLEL ?? 6) }, 
   for (let j = jobs.shift(); j; j = jobs.shift()) {
     const [nn, mode] = j.split(":"), p = Bun.spawn(["bun", "run", join(root, "bin/demo.ts"), nn!, mode!], { cwd: root, stdout: "pipe", stderr: "pipe", env: { ...process.env, LAB_NO_SAVE: "1" } });
     const out = (await new Response(p.stdout).text()).trim().split("\n").at(-1)!;
-    let r; try { r = JSON.parse(out); } catch { r = { outcome: `ERROR (exit ${await p.exited})` }; }
+    let r; try { r = JSON.parse(out); } catch { const e = await new Response(p.stderr).text(); r = { outcome: `ERROR (exit ${await p.exited})`, error: (e.match(/^.*(?:Error|error)\b.*$/m)?.[0] ?? e.slice(-200)).trim().slice(0, 240) }; }
     (res[[j, model === "fast" ? "" : model, process.env.LAB_LABEL ?? ""].filter(Boolean).join(" ")] ??= []).push(r);
   }
 }));

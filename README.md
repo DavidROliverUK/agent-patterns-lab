@@ -1,40 +1,28 @@
 # Agent patterns lab
 
-Nine ways to coordinate AI agents, each built in two different ways, each run with the pattern's control in place and then without it. Companion to the "Agent Patterns" articles.
+Nine ways to coordinate AI agents, each built in two different ways, then what happens when you combine them, ask a person to approve them, or change the model underneath. Every demo runs with its control in place and then without it. Companion to the "Agent Patterns" articles.
 
 Built 2026-12-28. Versions are pinned in each folder.
 
-| # | Pattern | Framework | The control | With it off |
-|---|---|---|---|---|
-| 01 | Sequential | CrewAI 1.15.40 | A gate in code between check and pay | It depends on the model: Haiku 5.5 declined to pay, gpt-oss 20b paid |
-| 02 | Handoff | OpenAI Agents SDK 0.21.0 | A refund limit at the receiving agent | A question about a refund moves money |
-| 03 | Orchestrator | LangGraph 1.7.3 | Code checks the plan before workers start | Workers repeat each other's reading |
-| 04 | Generator and verifier | Pydantic AI 2.67.0 | A written pass mark, a round limit, then a person | Incomplete copy is approved first time |
-| 05 | Group chat | Microsoft Agent Framework 1.27.0 | A decider outside the room | Six messages and no decision |
-| 06 | Blackboard | Vercel AI SDK 7.0.169 and SQLite | Claims that expire | One stalled agent strands its ticket |
-| 07 | Panel | Google ADK 2.14.0 | Four of five must agree | A 3 to 2 vote decides, and can flip between runs |
-| 08 | Message bus | LlamaIndex Workflows 0.14.25 | A tray for unclaimed events | An alert vanishes and the run reports success |
-| 09 | Agent teams | Mastra 1.82.0 | A test at the join, owned by neither team | Every team's test passes and the whole is broken |
+| Run | Pattern | First version | Second version (`01b` and so on) | The control | With the control off |
+|---|---|---|---|---|---|
+| `01` | Sequential | CrewAI 1.15.40 | LangGraph 1.7.3 | A gate in code between check and pay | Depends on the model: Haiku 5.5 declined to pay, gpt-oss 20b usually paid |
+| `02` | Handoff | OpenAI Agents SDK 0.21.0 | LangGraph 1.7.3 | A refund limit at the receiving agent | A question about a refund moves money |
+| `03` | Orchestrator | LangGraph 1.7.3 | CrewAI 1.15.40 | Code checks the plan before workers start | Workers repeat each other's reading |
+| `04` | Generator and verifier | Pydantic AI 2.67.0 | LangGraph 1.7.3 | A written pass mark, a round limit, then a person | Incomplete copy is approved first time |
+| `05` | Group chat | Microsoft Agent Framework 1.27.0 | LangGraph 1.7.3 | A decider outside the room | Six messages and no decision |
+| `06` | Blackboard | Vercel AI SDK 7.0.169 and SQLite | LangGraph 1.7.3 | Claims that expire | One stalled agent strands its ticket |
+| `07` | Panel | Google ADK 2.14.0 | LangGraph 1.7.3 | Four of five must agree | A 3 to 2 vote decides, and can flip between runs |
+| `08` | Message bus | LlamaIndex Workflows 0.14.25 | SQLite, no agent framework | A tray for unclaimed events | An alert vanishes and the run reports success |
+| `09` | Agent teams | Mastra 1.82.0 | CrewAI 1.15.40 | A test at the join, owned by neither team | Every team's test passes and the whole is broken |
+| `10a` | Orchestrator with a verifier | LangGraph 1.7.3 | | A check beside each worker | One check at the end spoils good copy along with bad |
+| `10b` | A verifier loop inside a retry | LangGraph 1.7.3 | | One count of rounds for the whole run | Two limits of three allow nine rounds |
+| `10c` | Orchestrator with a spending limit | LangGraph 1.7.3 | | A limit on the run's total | 60 GBP leaves under a 25 GBP limit |
+| `10d` | Group chat, then a panel | LangGraph 1.7.3 | | Judges vote without reading the meeting | Judges agree with each other more often |
+| `11` | Human approval | LangChain, no graph | | Code checks the record before a person is asked | Forty requests to read and nothing to tell the bad ones apart |
+| `12` | Model change | LangChain, no graph | | A changed answer holds the switch | A new model decides differently and nobody is told |
 
-## The second versions
-
-The same nine patterns, the same data and the same controls, built another way. Add `b` to the number.
-
-| # | Built with | Where |
-|---|---|---|
-| 01b, 02b, 04b, 05b, 06b, 07b | LangGraph 1.7.3 | `second-langgraph/` |
-| 03b, 09b | CrewAI 1.15.40 | `second-crewai/` |
-| 08b | SQLite, no agent framework | `second-plain/` |
-
-Results side by side are in [SERIES.md](SERIES.md).
-
-## Combining patterns
-
-`10-combining-langgraph/` joins two patterns at a time: `10a` to `10d`. Results are in [SERIES.md](SERIES.md).
-
-## Human approval
-
-`11-human-approval/` looks at what lands on an approver's desk. Run `11 on` or `11 off`; set `BLIND=1` to hide the customer's history from the agent.
+First and second versions share the same data and the same controls. Counts of what happened, run by run, are in [SERIES.md](SERIES.md), with the article that goes with each pattern.
 
 ## Run it
 
@@ -42,11 +30,13 @@ Needs [Bun](https://bun.sh), [uv](https://docs.astral.sh/uv/) and any OpenAI-com
 
 ```sh
 export GATEWAY_BASE_URL=... GATEWAY_API_KEY=... GATEWAY_MODEL=...
-(cd 02-handoff-openai-agents && bun install)   # TypeScript folders only: 02, 03, 06, 09, 10, 11, second-langgraph
+(cd 02-handoff-openai-agents && bun install)   # TypeScript folders only: 02, 03, 06, 09, 10, 11, 12, second-langgraph
 bun run demo 07 on        # control in place
 bun run demo 07 off       # control removed
 bun run demo 07b off      # the second version
 bun run demo 10c off      # a combination
+BLIND=1 bun run demo 11 off                             # the agent cannot see the customer's history
+GATEWAY_MODEL=another-model bun run demo 12 on          # compare a new model with the approved answers
 bun run repeat 10 07:off  # ten times, counting the outcomes
 PANEL_JSON=1 LAB_LABEL=json bun run repeat 20 07b:off   # the same panel, answering in JSON
 ```

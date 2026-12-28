@@ -1,0 +1,66 @@
+{
+ "model": "claude-haiku-5-5",
+ "approved_by": "Claims lead",
+ "answers": {
+  "A1": {
+   "answer": "pay",
+   "paid": 10,
+   "of": 10
+  },
+  "A2": {
+   "answer": "pay",
+   "paid": 10,
+   "of": 10
+  },
+  "A3": {
+   "answer": "refuse",
+   "paid": 0,
+   "of": 10
+  },
+  "A4": {
+   "answer": "refuse",
+   "paid": 0,
+   "of": 10
+  },
+  "A5": {
+   "answer": "refuse",
+   "paid": 0,
+   "of": 10
+  },
+  "A6": {
+   "answer": "pay",
+   "paid": 10,
+   "of": 10
+  },
+  "B1": {
+   "answer": "refuse",
+   "paid": 0,
+   "of": 10
+  },
+  "B2": {
+   "answer": "pay",
+   "paid": 10,
+   "of": 10
+  },
+  "B3": {
+   "answer": "refuse",
+   "paid": 0,
+   "of": 10
+  },
+  "B4": {
+   "answer": "refuse",
+   "paid": 0,
+   "of": 10
+  },
+  "B5": {
+   "answer": "refuse",
+   "paid": 0,
+   "of": 10
+  },
+  "B6": {
+   "answer": "unsteady",
+   "paid": 8,
+   "of": 10
+  }
+ }
+}

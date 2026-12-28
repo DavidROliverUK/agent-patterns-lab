@@ -1,0 +1,7 @@
+{
+  "owner": "Claims lead",
+  "pass_mark": "The same answer as the approved model on every claim in the set, or a named person accepts the difference",
+  "stops_at": "One pass through the twelve claims",
+  "may_do": "Decide claims only on the model that was approved",
+  "trace": "swap"
+}

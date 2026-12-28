@@ -7,6 +7,13 @@ const LINES = ["owner", "pass_mark", "stops_at", "may_do", "trace"] as const;
 export type Card = Record<(typeof LINES)[number], string>;
 export const gateway = { baseURL: process.env.GATEWAY_BASE_URL!, apiKey: process.env.GATEWAY_API_KEY!, model: process.env.GATEWAY_MODEL ?? "fast" };
 
+/** Some gateways now and then answer 200 with an empty body. Treat that as a failed call, so the client asks again. */
+export const checkedFetch = (async (url: any, init: any) => {
+  const r = await fetch(url, init);
+  if (r.ok && (await r.clone().text()).trim() === "null") throw new Error("empty reply from the gateway");
+  return r;
+}) as unknown as typeof fetch;
+
 /** `second` is set by second versions, e.g. start("01", "langgraph"): same run card, separate results file. */
 export function start(where: string, second = "") {
   const root = join(import.meta.dir, "..");
