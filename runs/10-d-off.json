@@ -1,0 +1,75 @@
+{
+ "demo": "10-combining-langgraph",
+ "second": "d",
+ "run_id": "comb-my7516fj",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Head of customer operations",
+  "pass_mark": "Every part passes its own check, and the whole run stays inside one budget",
+  "stops_at": "Limits counted across the whole run",
+  "may_do": "Refund up to 25 GBP in total without a person",
+  "trace": "comb"
+ },
+ "model_calls": 11,
+ "outcome": "refuse, by 3 votes to 2",
+ "facts": {
+  "pay": 2,
+  "refuse": 3,
+  "meeting_ended": [
+   "PAY",
+   "REFUSE",
+   "PAY"
+  ]
+ },
+ "events": [
+  {
+   "who": "handler",
+   "text": "PAY: The phone was taken while the customer was four metres away ordering at the counter, which is a short absence and arguably not \"unattended\" in any meaningful sense, and the clean nine-year history and prompt police report support paying. Unless the policy wording defines \"unattended\" more narrowly than a reasonable reading of this situation, I'd settle this one promptly."
+  },
+  {
+   "who": "underwriter",
+   "text": "REFUSE: the policy excludes theft where the item was left unattended, and a phone left on a table while its owner is at the counter is unattended in the ordinary sense, regardless of the four metres or the clean history. I'd want the exact wording checked for any definition of \"unattended,\" but on the plain terms as sold this falls within the exclusion."
+  },
+  {
+   "who": "adviser",
+   "text": "PAY: I disagree with the underwriter's plain-meaning reading, since a phone on a cafe table four metres from its owner, who is ordering in plain view, is arguably not \"unattended\" in the sense an exclusion is meant to catch. If the wording is ambiguous on that point, it should be read against the insurer and the claim paid."
+  },
+  {
+   "who": "handler",
+   "text": "PAY, on the condition that the policy wording doesn't define \"unattended\" in a way this clearly breaches; if it does, we should refuse. Absent such a definition, a four-metre absence in plain view is a reasonable reading that the exclusion doesn't apply, and any real ambiguity should be resolved in the customer's favour."
+  },
+  {
+   "who": "underwriter",
+   "text": "REFUSE: On the policy as sold, a phone left on a table while its owner is at the counter is ordinarily \"unattended,\" so the exclusion applies unless the wording defines the term more narrowly in the customer's favour. I'd still check the exact definition before we finalise, but I wouldn't pay on the handler's and adviser's reading without that check coming back clean."
+  },
+  {
+   "who": "adviser",
+   "text": "PAY: a phone on a cafe table four metres away, in plain view while its owner orders, is at least arguably not \"unattended,\" and any real ambiguity in the exclusion should be read against the insurer. Before settling, the policy definition of \"unattended\" must be checked, and if it clearly covers this situation, we should refuse."
+  },
+  {
+   "who": "fairness",
+   "text": "pay: A reasonable customer would expect a phone left on a cafe table while they order four metres away in plain view to be covered, and any ambiguity in the word \"unattended\" should be resolved in the customer's favour, subject to the policy wording not clearly defining it against this situation."
+  },
+  {
+   "who": "fraud",
+   "text": "refuse: From a false-claim angle the facts look genuine (prompt police report, nine-year clean history, consistent account), but the phone was left on an unattended table while the owner was at the counter, which the exclusion ordinarily covers, so I vote refuse on the policy terms unless the wording defines \"unattended\" more narrowly in the customer's favour."
+  },
+  {
+   "who": "ombudsman",
+   "text": "pay: An ombudsman would likely find that a phone left on a cafe table in plain view four metres away while its owner ordered is not clearly 'unattended' in the sense the exclusion targets, so any ambiguity in that term would be read in the customer's favour, especially given the prompt police report and nine years without claims."
+  },
+  {
+   "who": "precedent",
+   "text": "refuse: Treating like cases alike means applying the exclusion's ordinary meaning of"
+  },
+  {
+   "who": "wording",
+   "text": "refuse: Judging strictly by the policy wording, the theft exclusion applies to items left unattended, and a phone left on a cafe table while its owner is at the counter is ordinarily unattended, so the claim falls within the exclusion unless the policy defines the term more narrowly in the customer's favour, which none of the meeting notes indicate."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "refuse, by 3 votes to 2"
+  }
+ ]
+}

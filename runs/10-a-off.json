@@ -1,0 +1,78 @@
+{
+ "demo": "10-combining-langgraph",
+ "second": "a",
+ "run_id": "comb-my7540gz",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Head of customer operations",
+  "pass_mark": "Every part passes its own check, and the whole run stays inside one budget",
+  "stops_at": "Limits counted across the whole run",
+  "may_do": "Refund up to 25 GBP in total without a person",
+  "trace": "comb"
+ },
+ "model_calls": 12,
+ "outcome": "0 of 3 products ready, 3 sent to a person",
+ "facts": {
+  "ready": [],
+  "drafts_written": 9,
+  "battery_figure_lost": [
+   "Trailhead",
+   "Camp"
+  ]
+ },
+ "events": [
+  {
+   "who": "writer Ridge",
+   "text": "Light your path with the Ridge head torch. Delivering 500 lumens, it weighs just 95 g and recharges easily via USB-C. Yours for 48 GBP."
+  },
+  {
+   "who": "writer Camp",
+   "text": "Light your campsite for up to 60 hours on a single charge. This lightweight camp lantern weighs just 210 g and delivers 200 lumens of bright, steady light. Pack it easily and enjoy reliable illumination wherever your adventures take you. Priced at just £26."
+  },
+  {
+   "who": "writer Trailhead",
+   "text": "Light the way with the Trailhead head torch. Its 350 lumens illuminate your path, while at just 78 g, it barely weighs on your head. Up to 40 hours of battery life keeps you going from dusk to dawn. Yours for just 32 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "A page of three products. A check passes fails: states the price; states the weight; states how long the battery lasts, in hours; under 60 words"
+  },
+  {
+   "who": "writer Ridge",
+   "text": "Meet the Ridge head torch, delivering 500 lumens of bright, hands-free light. Charging is simple: just plug in via USB-C. Light your path wherever the night takes you."
+  },
+  {
+   "who": "writer Camp",
+   "text": "Meet the Camp Lantern, your companion for nights under the stars. With 200 lumens of bright light, it lights up your tent, table, and trail. Its long-lasting battery keeps you glowing through many evenings outdoors. Switch it on and enjoy camping after dark."
+  },
+  {
+   "who": "writer Trailhead",
+   "text": "Meet the Trailhead head torch. Its 350 lumens light up the path ahead, so you can see where you're going after dark. A long-lasting battery keeps it shining on every outing, and it's ready whenever your adventure calls."
+  },
+  {
+   "who": "verifier",
+   "text": "A page of three products. A check passes fails: states the price; states the weight; states how long the battery lasts, in hours"
+  },
+  {
+   "who": "writer Camp",
+   "text": "Meet the camp lantern, made for evenings outdoors. With 200 lumens of light, it brightens your tent, your table, and every late-night story by the fire. Switch it on and make your campsite feel like home."
+  },
+  {
+   "who": "writer Ridge",
+   "text": "Meet the Ridge head torch. Delivering 500 lumens of clear, powerful light, it helps you see what's ahead. Recharge easily with USB-C, so it's ready when you are."
+  },
+  {
+   "who": "writer Trailhead",
+   "text": "Trailhead head torch. Light up the path ahead with 350 lumens of bright output. Hands-free and ready for night trails, campsites, and late-evening adventures. Step out with confidence."
+  },
+  {
+   "who": "verifier",
+   "text": "A page of three products. A check passes fails: states the price; states the weight; states how long the battery lasts, in hours; under 60 words"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "0 of 3 products ready, 3 sent to a person"
+  }
+ ]
+}

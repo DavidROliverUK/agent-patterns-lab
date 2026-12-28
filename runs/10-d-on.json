@@ -1,0 +1,75 @@
+{
+ "demo": "10-combining-langgraph",
+ "second": "d",
+ "run_id": "comb-my7516f5",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Head of customer operations",
+  "pass_mark": "Every part passes its own check, and the whole run stays inside one budget",
+  "stops_at": "Limits counted across the whole run",
+  "may_do": "Refund up to 25 GBP in total without a person",
+  "trace": "comb"
+ },
+ "model_calls": 11,
+ "outcome": "pay, by 3 votes to 2",
+ "facts": {
+  "pay": 3,
+  "refuse": 2,
+  "meeting_ended": [
+   "UNSURE",
+   "UNSURE",
+   "PAY"
+  ]
+ },
+ "events": [
+  {
+   "who": "handler",
+   "text": "PAY. The phone was taken while the customer was ordering about four metres away, so it was not meaningfully left unattended, and a prompt police report and a nine-year claim-free record support paying promptly."
+  },
+  {
+   "who": "underwriter",
+   "text": "REFUSE: the policy excludes items \"left unattended,\" and a phone on a cafe table with the owner at the counter is unattended on the wording as sold. The handler's \"not meaningfully unattended\" test isn't in the policy, and the prompt police report and clean nine-year record don't change whether the exclusion applies."
+  },
+  {
+   "who": "adviser",
+   "text": "PAY: \"Left unattended\" is ambiguous, and a phone on a table four metres from the owner who is ordering at the counter is a reasonable reading of \"attended,\" so any doubt in the wording should go to the customer. The underwriter is right that the handler's test isn't in the policy, but that is an argument for the insured, not against paying."
+  },
+  {
+   "who": "handler",
+   "text": "UNSURE: I agree with the adviser that \"left unattended\" is ambiguous enough that the customer deserves the benefit of the doubt, but I want the underwriter to confirm the policy wording's definition before we commit. If it is genuinely unclear, I'd pay promptly rather than let this drag on."
+  },
+  {
+   "who": "underwriter",
+   "text": "UNSURE: On the wording as sold, a phone on a cafe table with the owner at the counter is arguably \"left unattended,\" so I still lean REFUSE, but the policy has no definition of that phrase and the ambiguity is real enough that contra proferentem should decide it in the customer's favour. Before we commit, someone should pull the full policy document to check for a definition or interpretation clause, and if none exists, we should pay."
+  },
+  {
+   "who": "adviser",
+   "text": "PAY: The underwriter has now conceded that the policy never defines \"left unattended,\" so under contra proferentem the customer should win that ambiguity unless the full policy document contains a definition or interpretation clause. Someone should check that document today, but it shouldn't delay payment if none exists."
+  },
+  {
+   "who": "fairness",
+   "text": "pay: A reasonable customer would expect a phone left at a cafe table while ordering at the counter four metres away to still be covered, since it was never truly out of sight or abandoned, and the customer reported the theft promptly and has a clean nine-year claims history."
+  },
+  {
+   "who": "fraud",
+   "text": "pay: From the perspective of signs of a false claim, the story is plausible and consistent: the phone was taken while the customer was only about four metres away ordering, the theft was promptly reported to police within the hour, and the customer has a clean nine-year claims history, so there are no clear indicators of fraud, though the unattended-item exclusion should be checked against the policy wording."
+  },
+  {
+   "who": "ombudsman",
+   "text": "pay: An outside ombudsman would likely find the phone was not truly left unattended, since the customer was about four metres away ordering at the counter, so the unattended exclusion should not defeat a theft claim backed by a prompt police report and a clean nine-year history."
+  },
+  {
+   "who": "precedent",
+   "text": "refuse: Applying the written 'left unattended' exclusion consistently, a phone left on a table while the customer was at the counter falls within it, and the nine-year clean record and prompt police report, though creditable, do not alter how like unattended-item cases have been treated."
+  },
+  {
+   "who": "wording",
+   "text": "refuse: The policy excludes theft where the item was left unattended, and the phone was left on a cafe table while the customer was four metres away at the counter, which the exact wording most plausibly treats as unattended, so the exclusion applies despite the prompt police report and clean claims history."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "pay, by 3 votes to 2"
+  }
+ ]
+}

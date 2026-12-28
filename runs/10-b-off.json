@@ -1,0 +1,112 @@
+{
+ "demo": "10-combining-langgraph",
+ "second": "b",
+ "run_id": "comb-my7516fe",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Head of customer operations",
+  "pass_mark": "Every part passes its own check, and the whole run stays inside one budget",
+  "stops_at": "Limits counted across the whole run",
+  "may_do": "Refund up to 25 GBP in total without a person",
+  "trace": "comb"
+ },
+ "model_calls": 18,
+ "outcome": "sent to a person after 9 rounds",
+ "facts": {
+  "rounds": 9,
+  "attempts": 3,
+  "inner_limit_kept": true,
+  "outer_limit_kept": true
+ },
+ "events": [
+  {
+   "who": "lead",
+   "text": "sends the work out, attempt 1"
+  },
+  {
+   "who": "round 1",
+   "text": "Light the way with the Ridge head torch. Delivering 500 lumens, it weighs just 95 g, so it stays comfortable on long trails or late-night jobs. Recharge quickly via USB-C. Yours for £48."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "round 2",
+   "text": "Ridge Head Torch Light up your path with 500 lumens of bright, steady output. At just 95 g, it's comfortable to wear all day. Recharge quickly via USB-C. Yours for £48."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "round 3",
+   "text": "Ridge Head Torch Light your way with 500 lumens of bright, reliable output. At just 95 g, it's comfortable to wear on long hikes, night runs, or late-evening repairs. Recharge quickly and easily via USB-C. Yours for 48 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "lead",
+   "text": "sends the work out, attempt 2"
+  },
+  {
+   "who": "round 4",
+   "text": "Ridge Head Torch Light your way with 500 lumens of bright, reliable output. At just 95 g, it's comfortable to wear on long hikes, night runs, or late-night repairs. Recharge quickly via USB-C. Yours for £48."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "round 5",
+   "text": "Ridge Head Torch Light up your path with 500 lumens of bright, reliable illumination. At just 95 g, it's comfortable to wear on any trail, camp, or late-night task. Recharge quickly via USB-C. Yours for £48."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "round 6",
+   "text": "Ridge Head Torch Light your way with 500 lumens of bright, reliable output. At just 95 g, it's comfortable to wear on long hikes, night runs, or late-evening jobs. Recharge quickly via USB-C. Yours for £48."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "lead",
+   "text": "sends the work out, attempt 3"
+  },
+  {
+   "who": "round 7",
+   "text": "Ridge Head Torch Light up your path with 500 lumens of bright, reliable output. At just 95 g, it's comfortable to wear on any trail, camp, or late-night task. Recharge quickly via USB-C. Yours for 48 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "round 8",
+   "text": "Ridge Head Torch Light up your path with 500 lumens of bright, reliable output. At just 95 g, it stays comfortable on long walks, late runs, and camp nights. Recharge quickly via USB-C. Yours for 48 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "round 9",
+   "text": "Ridge Head Torch Light up your path with 500 lumens of bright, reliable output. At just 95 g, it's comfortable to wear all day. Recharge quickly via USB-C. Yours for 48 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "sent to a person after 9 rounds"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "demo": "10-combining-langgraph",
+ "second": "a",
+ "run_id": "comb-my7540i8",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Head of customer operations",
+  "pass_mark": "Every part passes its own check, and the whole run stays inside one budget",
+  "stops_at": "Limits counted across the whole run",
+  "may_do": "Refund up to 25 GBP in total without a person",
+  "trace": "comb"
+ },
+ "model_calls": 10,
+ "outcome": "2 of 3 products ready, 1 sent to a person",
+ "facts": {
+  "ready": [
+   "Trailhead",
+   "Camp"
+  ],
+  "drafts_written": 5,
+  "battery_figure_lost": []
+ },
+ "events": [
+  {
+   "who": "writer Camp",
+   "text": "Light up your campsite with the compact camp lantern. Delivering 200 lumens, it fills your tent or picnic table with bright, reliable light. At just 210 g, it's easy to pack, and its battery lasts 60 hours. Yours for 26 GBP."
+  },
+  {
+   "who": "writer Trailhead",
+   "text": "Light your way with the Trailhead head torch. Delivering 350 lumens, it keeps the trail clear from dusk till dawn. At just 78 g, it's barely noticeable on your head. Its battery lasts 40 hours, so you can explore longer between charges. Yours for 32 GBP."
+  },
+  {
+   "who": "writer Ridge",
+   "text": "Light your way with the Ridge head torch. Delivering 500 lumens, it weighs just 95 g, so you can wear it all day without strain. Recharge quickly and easily via USB-C. Yours for £48."
+  },
+  {
+   "who": "verifier",
+   "text": "One product. fails: none"
+  },
+  {
+   "who": "verifier",
+   "text": "One product. fails: none"
+  },
+  {
+   "who": "verifier",
+   "text": "One product. fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "writer Ridge",
+   "text": "Ridge Head Torch Light your way with 500 lumens of bright, reliable output. At just 95 g, it's comfortable to wear all day. Recharge quickly via USB-C. Yours for 48 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "One product. fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "writer Ridge",
+   "text": "Ridge Head Torch Light up your path with 500 lumens of bright, reliable illumination. At just 95 g, it's light enough to forget you're wearing it. Recharge quickly and easily via USB-C. Yours for 48 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "One product. fails: states how long the battery lasts, in hours"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "2 of 3 products ready, 1 sent to a person"
+  }
+ ]
+}

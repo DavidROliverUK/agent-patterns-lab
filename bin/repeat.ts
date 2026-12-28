@@ -1,10 +1,11 @@
 // Repeats demos and counts the outcomes, because one run of a model proves little.
 // Usage: bin/with-gateway bun run bin/repeat.ts <times> <NN:mode> [NN:mode ...]   Adds to runs/repeats.json.
+// LAB_FILE names another results file in runs/, so that separate batches can run at the same time.
 // LAB_LABEL adds a word to the saved name, for a variation such as PANEL_JSON=1 LAB_LABEL=json.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 const model = process.env.GATEWAY_MODEL ?? "fast";
-const [times, ...what] = process.argv.slice(2), root = join(import.meta.dir, ".."), file = join(root, "runs/repeats.json");
+const [times, ...what] = process.argv.slice(2), root = join(import.meta.dir, ".."), file = join(root, "runs", process.env.LAB_FILE ?? "repeats.json");
 const jobs = what.flatMap((w) => Array.from({ length: Number(times) }, () => w)), res: Record<string, any[]> = {};
 await Promise.all(Array.from({ length: Number(process.env.LAB_PARALLEL ?? 6) }, async () => {
   for (let j = jobs.shift(); j; j = jobs.shift()) {

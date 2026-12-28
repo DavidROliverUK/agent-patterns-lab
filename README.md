@@ -28,16 +28,21 @@ The same nine patterns, the same data and the same controls, built another way. 
 
 Results side by side are in [SERIES.md](SERIES.md).
 
+## Combining patterns
+
+`10-combining-langgraph/` joins two patterns at a time: `10a` to `10d`. Results are in [SERIES.md](SERIES.md).
+
 ## Run it
 
 Needs [Bun](https://bun.sh), [uv](https://docs.astral.sh/uv/) and any OpenAI-compatible chat-completions endpoint that supports tool calls and JSON schema.
 
 ```sh
 export GATEWAY_BASE_URL=... GATEWAY_API_KEY=... GATEWAY_MODEL=...
-(cd 02-handoff-openai-agents && bun install)   # TypeScript folders only: 02, 03, 06, 09, second-langgraph
+(cd 02-handoff-openai-agents && bun install)   # TypeScript folders only: 02, 03, 06, 09, 10, second-langgraph
 bun run demo 07 on        # control in place
 bun run demo 07 off       # control removed
 bun run demo 07b off      # the second version
+bun run demo 10c off      # a combination
 bun run repeat 10 07:off  # ten times, counting the outcomes
 PANEL_JSON=1 LAB_LABEL=json bun run repeat 20 07b:off   # the same panel, answering in JSON
 ```
