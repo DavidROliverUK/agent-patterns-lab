@@ -56,6 +56,14 @@ Every folder has a `run-card.json` with five lines: owner, pass mark, stops at, 
 
 `runs/` holds one saved run of each, plus `repeats.json` with the repeat counts.
 
+## Why so much LangGraph?
+
+The nine first versions use nine different frameworks. Six of the second versions, and all four combinations, use LangGraph, so that patterns can be compared without the framework changing each time.
+
+LangGraph was chosen for that job because it has matured well. It has been [on PyPI since January 2024](https://pypi.org/project/langgraph/#history), longer than most of the frameworks here, has an [active contributor base](https://github.com/langchain-ai/langgraph/graphs/contributors) and [reached 1.0](https://pypi.org/project/langgraph/1.0.0/) in October 2025. It also keeps routing, stopping and pausing for a person visible in the code. It should always be evaluated. That is a place on the shortlist, not a verdict: CrewAI and LlamaIndex are older, and `08b` needs no agent framework at all.
+
+LangChain supplies the model connection, tools and messages underneath. `11` and `12` use it without a graph because neither needs one.
+
 ## Notes on the frameworks
 
 - **CrewAI** ships sequential and hierarchical processes. A "consensual" process is still a TODO in its source.
