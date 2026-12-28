@@ -1,0 +1,10 @@
+{
+  "name": "demo-03-mastra",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@mastra/core": "1.82.0",
+    "@mastra/libsql": "1.29.0",
+    "zod": "4.6.7"
+  }
+}

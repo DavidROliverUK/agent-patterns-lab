@@ -1,0 +1,64 @@
+{
+ "demo": "05-group-chat-microsoft",
+ "run_id": "chat-1a2bbfc0dae",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Chief architect",
+  "pass_mark": "One recorded decision with a name on it",
+  "stops_at": "6 turns",
+  "may_do": "Give advice only",
+  "trace": "chat"
+ },
+ "model_calls": 7,
+ "outcome": "arguments handed to a named decider",
+ "facts": {
+  "decision": "waiting for Chief architect",
+  "messages": 6,
+  "readings": 12,
+  "final_positions": {
+   "engineer": "BUY",
+   "accountant": "BUY",
+   "operations": "BUY"
+  },
+  "agreed": true
+ },
+ "events": [
+  {
+   "who": "engineer",
+   "text": "BUILD or BUY? My vote is BUY for the 4-week launch, but only if the vendor can be configured for split shifts or we accept a manual workaround for the fifth of staff who work them, since a 6-month build delays everyone else's benefit. Before committing, I'd confirm whether that workaround is a spreadsheet or something that breaks payroll and rota accuracy, because that decides whether 30k a year is actually cheap."
+  },
+  {
+   "who": "accountant",
+   "text": "BUY: over three years, buying costs about 90k with no upfront spend, while building costs 90k plus ongoing maintenance and six months of delay. The split-shift gap only changes this if the manual workaround for the fifth of staff costs more than the build's extra spend, so price that workaround before signing."
+  },
+  {
+   "who": "operations",
+   "text": "BUY, because going live before summer matters most and a 6-month build misses that. Before signing, confirm with the vendor that split shifts can be configured, or that the manual workaround for the fifth of staff who work them won't break rota or payroll accuracy."
+  },
+  {
+   "who": "engineer",
+   "text": "BUY, but only after the vendor confirms in writing whether split shifts can be configured, and if they can't, we need to price the manual workaround for the fifth of staff who work them before signing. A spreadsheet that feeds payroll by hand is a real cost and an error risk, so if it's that, the 30k a year may not be the cheap option we think it is."
+  },
+  {
+   "who": "accountant",
+   "text": "BUY: over three years, buying is about 90k with no build cost or six-month delay, while building is 90k plus maintenance. Buying only loses if the split-shift workaround for the fifth of staff costs more over three years than the build's maintenance and delay, so we should price that before signing."
+  },
+  {
+   "who": "operations",
+   "text": "BUY, as long as the vendor confirms in writing that split shifts can be configured, or we price the manual workaround for the fifth of staff before signing. If the workaround is a spreadsheet that feeds payroll by hand, we need to weigh its error risk and ongoing cost against the build's extra spend and six-month delay."
+  },
+  {
+   "who": "scribe",
+   "text": "**Build:** Building avoids the split-shift gap entirely, gives you a system fitted to all staff with no recurring licence fee, and you own it. Over time that could be cheaper than 30k a year, with no dependence on a vendor's roadmap. **Buy:** Buying is live in 4 weeks, before summer, for 30k a year instead of 90k upfront, and a six-month build delays the benefit for the other four-fifths of staff. Over three years the costs are roughly comparable, and buying avoids build risk and ongoing maintenance. **What settles it:** Whether the vendor confirms in writing that split shifts can be configured. If yes, buying wins without a workaround. If no, the three-year cost of the manual workaround for the fifth of staff decides it."
+  },
+  {
+   "who": "DECISION",
+   "text": "waiting for Chief architect"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "arguments handed to a named decider"
+  }
+ ]
+}

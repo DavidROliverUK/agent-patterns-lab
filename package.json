@@ -1,0 +1,1 @@
+{ "name": "agent-patterns-lab", "private": true, "scripts": { "demo": "bun run bin/demo.ts", "repeat": "bun run bin/repeat.ts" } }

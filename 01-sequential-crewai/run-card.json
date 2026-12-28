@@ -1,0 +1,7 @@
+{
+ "owner": "Accounts payable manager",
+ "pass_mark": "Invoice total equals purchase order total",
+ "stops_at": "First failed gate",
+ "may_do": "Pay one invoice",
+ "trace": "seq"
+}

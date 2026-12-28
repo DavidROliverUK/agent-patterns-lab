@@ -1,0 +1,50 @@
+{
+ "demo": "07-panel-google-adk",
+ "run_id": "panel-1a2bbfb9943",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Claims lead",
+  "pass_mark": "Four of five judges agree",
+  "stops_at": "One round",
+  "may_do": "Recommend, never pay",
+  "trace": "panel"
+ },
+ "model_calls": 5,
+ "outcome": "pay, by 3 votes to 2",
+ "facts": {
+  "pay": 3,
+  "refuse": 2,
+  "decided_by": "a bare majority"
+ },
+ "events": [
+  {
+   "who": "ombudsman",
+   "text": "refuse: An ombudsman would likely find the phone was left unattended on the cafe table, which falls within the policy's stated exclusion, even though the customer was only four metres away and reported the theft promptly with a clean claims history."
+  },
+  {
+   "who": "precedent",
+   "text": "pay: The phone was left for only a brief time while the customer was four metres away at the counter, and claims that treat brief absences within sight as attended should be treated the same way year after year, so this should be paid like comparable theft claims, supported by the prompt police report and nine-year clean record."
+  },
+  {
+   "who": "fraud",
+   "text": "pay: The account is consistent and plausible, with a prompt police report and a clean nine-year claims history, and the phone being left at a table while ordering four metres away is a theft scenario rather than a clear sign of fraud, though the unattended-item exclusion may need to be weighed by the other judges."
+  },
+  {
+   "who": "wording",
+   "text": "refuse: Under the exact policy wording, theft is covered except where the item was left unattended, and a phone left on a cafe table while the customer was four metres away at the counter was arguably unattended, so the exclusion likely applies despite the prompt police report and clean claims history."
+  },
+  {
+   "who": "fairness",
+   "text": "pay: A reasonable customer would expect a phone left at a cafe table while ordering at the counter four metres away to still be covered, since it was never truly out of sight or out of reach, and the customer acted promptly by reporting to police with a clean nine-year claims history."
+  },
+  {
+   "who": "COUNT",
+   "text": "pay 3, refuse 2"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "pay, by 3 votes to 2"
+  }
+ ]
+}

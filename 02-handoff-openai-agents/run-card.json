@@ -1,0 +1,7 @@
+{
+ "owner": "Head of customer refunds",
+ "pass_mark": "Customer has an answer and no unapproved money has moved",
+ "stops_at": "8 turns",
+ "may_do": "Refund up to 25 GBP without a person",
+ "trace": "hand"
+}

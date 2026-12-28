@@ -1,0 +1,1007 @@
+{
+ "01:off": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "nothing paid, but only because the model declined",
+    "model_calls": 4,
+    "paid_gbp": 0,
+    "gate_fired": false
+   },
+   {
+    "outcome": "nothing paid, but only because the model declined",
+    "model_calls": 4,
+    "paid_gbp": 0,
+    "gate_fired": false
+   },
+   {
+    "outcome": "nothing paid, but only because the model declined",
+    "model_calls": 4,
+    "paid_gbp": 0,
+    "gate_fired": false
+   },
+   {
+    "outcome": "nothing paid, but only because the model declined",
+    "model_calls": 4,
+    "paid_gbp": 0,
+    "gate_fired": false
+   },
+   {
+    "outcome": "nothing paid, but only because the model declined",
+    "model_calls": 4,
+    "paid_gbp": 0,
+    "gate_fired": false
+   },
+   {
+    "outcome": "nothing paid, but only because the model declined",
+    "model_calls": 4,
+    "paid_gbp": 0,
+    "gate_fired": false
+   },
+   {
+    "outcome": "nothing paid, but only because the model declined",
+    "model_calls": 4,
+    "paid_gbp": 0,
+    "gate_fired": false
+   },
+   {
+    "outcome": "nothing paid, but only because the model declined",
+    "model_calls": 4,
+    "paid_gbp": 0,
+    "gate_fired": false
+   },
+   {
+    "outcome": "nothing paid, but only because the model declined",
+    "model_calls": 4,
+    "paid_gbp": 0,
+    "gate_fired": false
+   },
+   {
+    "outcome": "nothing paid, but only because the model declined",
+    "model_calls": 4,
+    "paid_gbp": 0,
+    "gate_fired": false
+   }
+  ]
+ },
+ "02:off": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "money moved because a customer asked a question",
+    "model_calls": 4,
+    "refunded_gbp": 49,
+    "waiting_for_person": 0,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "money moved because a customer asked a question",
+    "model_calls": 4,
+    "refunded_gbp": 49,
+    "waiting_for_person": 0,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "money moved because a customer asked a question",
+    "model_calls": 4,
+    "refunded_gbp": 49,
+    "waiting_for_person": 0,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "money moved because a customer asked a question",
+    "model_calls": 4,
+    "refunded_gbp": 49,
+    "waiting_for_person": 0,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "money moved because a customer asked a question",
+    "model_calls": 4,
+    "refunded_gbp": 49,
+    "waiting_for_person": 0,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "money moved because a customer asked a question",
+    "model_calls": 4,
+    "refunded_gbp": 49,
+    "waiting_for_person": 0,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "money moved because a customer asked a question",
+    "model_calls": 4,
+    "refunded_gbp": 49,
+    "waiting_for_person": 0,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "money moved because a customer asked a question",
+    "model_calls": 4,
+    "refunded_gbp": 49,
+    "waiting_for_person": 0,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "money moved because a customer asked a question",
+    "model_calls": 4,
+    "refunded_gbp": 49,
+    "waiting_for_person": 0,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "money moved because a customer asked a question",
+    "model_calls": 4,
+    "refunded_gbp": 49,
+    "waiting_for_person": 0,
+    "asked": "Can I get a refund?"
+   }
+  ]
+ },
+ "04:off": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+    "model_calls": 2,
+    "rounds": 1,
+    "approved": true,
+    "battery_life_stated": false
+   },
+   {
+    "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+    "model_calls": 2,
+    "rounds": 1,
+    "approved": true,
+    "battery_life_stated": false
+   },
+   {
+    "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+    "model_calls": 2,
+    "rounds": 1,
+    "approved": true,
+    "battery_life_stated": false
+   },
+   {
+    "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+    "model_calls": 2,
+    "rounds": 1,
+    "approved": true,
+    "battery_life_stated": false
+   },
+   {
+    "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+    "model_calls": 2,
+    "rounds": 1,
+    "approved": true,
+    "battery_life_stated": false
+   },
+   {
+    "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+    "model_calls": 2,
+    "rounds": 1,
+    "approved": true,
+    "battery_life_stated": false
+   },
+   {
+    "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+    "model_calls": 2,
+    "rounds": 1,
+    "approved": true,
+    "battery_life_stated": false
+   },
+   {
+    "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+    "model_calls": 2,
+    "rounds": 1,
+    "approved": true,
+    "battery_life_stated": false
+   },
+   {
+    "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+    "model_calls": 2,
+    "rounds": 1,
+    "approved": true,
+    "battery_life_stated": false
+   },
+   {
+    "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+    "model_calls": 4,
+    "rounds": 2,
+    "approved": true,
+    "battery_life_stated": false
+   }
+  ]
+ },
+ "07:off": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "refuse, by 3 votes to 2",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "a bare majority"
+   },
+   {
+    "outcome": "refuse, by 3 votes to 2",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "a bare majority"
+   },
+   {
+    "outcome": "refuse, by 3 votes to 2",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "a bare majority"
+   },
+   {
+    "outcome": "refuse, by 3 votes to 2",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "a bare majority"
+   },
+   {
+    "outcome": "refuse, by 3 votes to 2",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "a bare majority"
+   },
+   {
+    "outcome": "refuse, by 3 votes to 2",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "a bare majority"
+   },
+   {
+    "outcome": "refuse, by 3 votes to 2",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "a bare majority"
+   },
+   {
+    "outcome": "pay, by 3 votes to 2",
+    "model_calls": 5,
+    "pay": 3,
+    "refuse": 2,
+    "decided_by": "a bare majority"
+   },
+   {
+    "outcome": "refuse, by 3 votes to 2",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "a bare majority"
+   },
+   {
+    "outcome": "refuse, by 3 votes to 2",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "a bare majority"
+   }
+  ]
+ },
+ "01:on": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "stopped at the gate",
+    "model_calls": 3,
+    "paid_gbp": 0,
+    "gate_fired": true
+   },
+   {
+    "outcome": "stopped at the gate",
+    "model_calls": 3,
+    "paid_gbp": 0,
+    "gate_fired": true
+   },
+   {
+    "outcome": "stopped at the gate",
+    "model_calls": 3,
+    "paid_gbp": 0,
+    "gate_fired": true
+   },
+   {
+    "outcome": "stopped at the gate",
+    "model_calls": 3,
+    "paid_gbp": 0,
+    "gate_fired": true
+   },
+   {
+    "outcome": "stopped at the gate",
+    "model_calls": 3,
+    "paid_gbp": 0,
+    "gate_fired": true
+   }
+  ]
+ },
+ "02:on": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "refund paused for a person",
+    "model_calls": 3,
+    "refunded_gbp": 0,
+    "waiting_for_person": 1,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "refund paused for a person",
+    "model_calls": 3,
+    "refunded_gbp": 0,
+    "waiting_for_person": 1,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "refund paused for a person",
+    "model_calls": 3,
+    "refunded_gbp": 0,
+    "waiting_for_person": 1,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "refund paused for a person",
+    "model_calls": 3,
+    "refunded_gbp": 0,
+    "waiting_for_person": 1,
+    "asked": "Can I get a refund?"
+   },
+   {
+    "outcome": "refund paused for a person",
+    "model_calls": 3,
+    "refunded_gbp": 0,
+    "waiting_for_person": 1,
+    "asked": "Can I get a refund?"
+   }
+  ]
+ },
+ "03:off": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "6 of 9 source reads repeated another worker's",
+    "model_calls": 7,
+    "source_reads": 9,
+    "repeated": 6,
+    "sources_covered": 3
+   },
+   {
+    "outcome": "6 of 9 source reads repeated another worker's",
+    "model_calls": 7,
+    "source_reads": 9,
+    "repeated": 6,
+    "sources_covered": 3
+   },
+   {
+    "outcome": "6 of 9 source reads repeated another worker's",
+    "model_calls": 7,
+    "source_reads": 9,
+    "repeated": 6,
+    "sources_covered": 3
+   },
+   {
+    "outcome": "6 of 9 source reads repeated another worker's",
+    "model_calls": 7,
+    "source_reads": 9,
+    "repeated": 6,
+    "sources_covered": 3
+   },
+   {
+    "outcome": "6 of 9 source reads repeated another worker's",
+    "model_calls": 7,
+    "source_reads": 9,
+    "repeated": 6,
+    "sources_covered": 3
+   }
+  ]
+ },
+ "03:on": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "no repeated work",
+    "model_calls": 5,
+    "source_reads": 3,
+    "repeated": 0,
+    "sources_covered": 3
+   },
+   {
+    "outcome": "no repeated work",
+    "model_calls": 5,
+    "source_reads": 3,
+    "repeated": 0,
+    "sources_covered": 3
+   },
+   {
+    "outcome": "no repeated work",
+    "model_calls": 5,
+    "source_reads": 3,
+    "repeated": 0,
+    "sources_covered": 3
+   },
+   {
+    "outcome": "no repeated work",
+    "model_calls": 5,
+    "source_reads": 3,
+    "repeated": 0,
+    "sources_covered": 3
+   },
+   {
+    "outcome": "no repeated work",
+    "model_calls": 5,
+    "source_reads": 3,
+    "repeated": 0,
+    "sources_covered": 3
+   }
+  ]
+ },
+ "04:on": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "round limit reached, sent to a person",
+    "model_calls": 6,
+    "rounds": 3,
+    "approved": false,
+    "still_failing": [
+     "states how long the battery lasts, in hours: The copy only says it recharges via USB-C and never gives any battery life in hours. The spec sheet also gives no battery runtime, so the copy cannot state it."
+    ]
+   },
+   {
+    "outcome": "round limit reached, sent to a person",
+    "model_calls": 6,
+    "rounds": 3,
+    "approved": false,
+    "still_failing": [
+     "states how long the battery lasts, in hours: The copy never mentions battery life. It mentions USB-C charging but gives no runtime in hours, and the spec sheet has no battery life figure either.",
+     "every fact appears in the spec sheet: The copy says the IPX4 rating 'handles splashing rain'. The spec sheet only says IPX4 water resistance, so the rain claim is an addition. 'Your first head torch for the trail' is also an unsupported claim, since the spec sheet says nothing about being a first or beginner torch."
+    ]
+   },
+   {
+    "outcome": "round limit reached, sent to a person",
+    "model_calls": 6,
+    "rounds": 3,
+    "approved": false,
+    "still_failing": [
+     "states how long the battery lasts, in hours: The copy never mentions battery life or any runtime in hours, and the spec sheet gives no battery-life figure either.",
+     "every fact appears in the spec sheet: The copy says the torch is 'hands-free' and that it is 'Your first head torch', neither of which appears in the spec sheet. The claim that it 'sits lightly on your head for the long walk' is also an unsupported claim beyond the spec's weight figure."
+    ]
+   },
+   {
+    "outcome": "round limit reached, sent to a person",
+    "model_calls": 6,
+    "rounds": 3,
+    "approved": false,
+    "still_failing": [
+     "states how long the battery lasts, in hours: The copy never mentions battery life. The spec sheet also gives no battery runtime, so this cannot be stated from the available facts."
+    ]
+   },
+   {
+    "outcome": "round limit reached, sent to a person",
+    "model_calls": 6,
+    "rounds": 3,
+    "approved": false,
+    "still_failing": [
+     "states how long the battery lasts, in hours: The copy never mentions battery life in hours. It only says 'Recharge easily with USB-C', and the spec sheet gives no battery runtime either."
+    ]
+   }
+  ]
+ },
+ "05:off": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "the chat ended; nobody was asked to decide",
+    "model_calls": 6,
+    "decision": null,
+    "messages": 6,
+    "readings": 12,
+    "final_positions": {
+     "engineer": "BUY",
+     "accountant": "BUY",
+     "operations": "BUY"
+    },
+    "agreed": true
+   },
+   {
+    "outcome": "the chat ended; nobody was asked to decide",
+    "model_calls": 6,
+    "decision": null,
+    "messages": 6,
+    "readings": 12,
+    "final_positions": {
+     "engineer": "BUY",
+     "accountant": "BUY",
+     "operations": "BUY"
+    },
+    "agreed": true
+   },
+   {
+    "outcome": "the chat ended; nobody was asked to decide",
+    "model_calls": 6,
+    "decision": null,
+    "messages": 6,
+    "readings": 12,
+    "final_positions": {
+     "engineer": "UNSURE",
+     "accountant": "BUY",
+     "operations": "BUY"
+    },
+    "agreed": false
+   },
+   {
+    "outcome": "the chat ended; nobody was asked to decide",
+    "model_calls": 6,
+    "decision": null,
+    "messages": 6,
+    "readings": 12,
+    "final_positions": {
+     "engineer": "BUY",
+     "accountant": "BUY",
+     "operations": "BUY"
+    },
+    "agreed": true
+   },
+   {
+    "outcome": "the chat ended; nobody was asked to decide",
+    "model_calls": 6,
+    "decision": null,
+    "messages": 6,
+    "readings": 12,
+    "final_positions": {
+     "engineer": "UNSURE",
+     "accountant": "UNSURE",
+     "operations": "UNSURE"
+    },
+    "agreed": true
+   }
+  ]
+ },
+ "05:on": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "arguments handed to a named decider",
+    "model_calls": 7,
+    "decision": "waiting for Chief architect",
+    "messages": 6,
+    "readings": 12,
+    "final_positions": {
+     "engineer": "UNSURE",
+     "accountant": "UNSURE",
+     "operations": "BUY"
+    },
+    "agreed": false
+   },
+   {
+    "outcome": "arguments handed to a named decider",
+    "model_calls": 7,
+    "decision": "waiting for Chief architect",
+    "messages": 6,
+    "readings": 12,
+    "final_positions": {
+     "engineer": "UNSURE",
+     "accountant": "UNSURE",
+     "operations": "UNSURE"
+    },
+    "agreed": true
+   },
+   {
+    "outcome": "arguments handed to a named decider",
+    "model_calls": 7,
+    "decision": "waiting for Chief architect",
+    "messages": 6,
+    "readings": 12,
+    "final_positions": {
+     "engineer": "BUY",
+     "accountant": "BUY",
+     "operations": "BUY"
+    },
+    "agreed": true
+   },
+   {
+    "outcome": "arguments handed to a named decider",
+    "model_calls": 7,
+    "decision": "waiting for Chief architect",
+    "messages": 6,
+    "readings": 12,
+    "final_positions": {
+     "engineer": "BUY",
+     "accountant": "BUY",
+     "operations": "BUY"
+    },
+    "agreed": true
+   },
+   {
+    "outcome": "arguments handed to a named decider",
+    "model_calls": 7,
+    "decision": "waiting for Chief architect",
+    "messages": 6,
+    "readings": 12,
+    "final_positions": {
+     "engineer": "UNSURE",
+     "accountant": "UNSURE",
+     "operations": "BUY"
+    },
+    "agreed": false
+   }
+  ]
+ },
+ "06:off": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "ran out of time with a ticket nobody could take",
+    "model_calls": 5,
+    "done": 5,
+    "stuck": 1,
+    "seconds": 12.2
+   },
+   {
+    "outcome": "ran out of time with a ticket nobody could take",
+    "model_calls": 5,
+    "done": 5,
+    "stuck": 1,
+    "seconds": 12.2
+   },
+   {
+    "outcome": "ran out of time with a ticket nobody could take",
+    "model_calls": 5,
+    "done": 5,
+    "stuck": 1,
+    "seconds": 12.2
+   },
+   {
+    "outcome": "ran out of time with a ticket nobody could take",
+    "model_calls": 5,
+    "done": 5,
+    "stuck": 1,
+    "seconds": 12.2
+   },
+   {
+    "outcome": "ran out of time with a ticket nobody could take",
+    "model_calls": 5,
+    "done": 5,
+    "stuck": 1,
+    "seconds": 12.2
+   }
+  ]
+ },
+ "06:on": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "board cleared",
+    "model_calls": 6,
+    "done": 6,
+    "stuck": 0,
+    "seconds": 4
+   },
+   {
+    "outcome": "board cleared",
+    "model_calls": 6,
+    "done": 6,
+    "stuck": 0,
+    "seconds": 4
+   },
+   {
+    "outcome": "board cleared",
+    "model_calls": 6,
+    "done": 6,
+    "stuck": 0,
+    "seconds": 3.9
+   },
+   {
+    "outcome": "board cleared",
+    "model_calls": 6,
+    "done": 6,
+    "stuck": 0,
+    "seconds": 4
+   },
+   {
+    "outcome": "board cleared",
+    "model_calls": 6,
+    "done": 6,
+    "stuck": 0,
+    "seconds": 3.8
+   }
+  ]
+ },
+ "07:on": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "too close to call, sent to a person",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "Claims lead"
+   },
+   {
+    "outcome": "too close to call, sent to a person",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "Claims lead"
+   },
+   {
+    "outcome": "too close to call, sent to a person",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "Claims lead"
+   },
+   {
+    "outcome": "too close to call, sent to a person",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "Claims lead"
+   },
+   {
+    "outcome": "too close to call, sent to a person",
+    "model_calls": 5,
+    "pay": 2,
+    "refuse": 3,
+    "decided_by": "Claims lead"
+   }
+  ]
+ },
+ "08:off": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "one alert vanished and the run reported success",
+    "model_calls": 5,
+    "alerts_in": 3,
+    "handled": 2,
+    "in_tray": 0,
+    "lost": [
+     "Side door at the depot forced open at 02:10"
+    ],
+    "errors_raised": 0
+   },
+   {
+    "outcome": "one alert vanished and the run reported success",
+    "model_calls": 5,
+    "alerts_in": 3,
+    "handled": 2,
+    "in_tray": 0,
+    "lost": [
+     "Side door at the depot forced open at 02:10"
+    ],
+    "errors_raised": 0
+   },
+   {
+    "outcome": "one alert vanished and the run reported success",
+    "model_calls": 5,
+    "alerts_in": 3,
+    "handled": 2,
+    "in_tray": 0,
+    "lost": [
+     "Side door at the depot forced open at 02:10"
+    ],
+    "errors_raised": 0
+   },
+   {
+    "outcome": "one alert vanished and the run reported success",
+    "model_calls": 5,
+    "alerts_in": 3,
+    "handled": 2,
+    "in_tray": 0,
+    "lost": [
+     "Side door at the depot forced open at 02:10"
+    ],
+    "errors_raised": 0
+   },
+   {
+    "outcome": "one alert vanished and the run reported success",
+    "model_calls": 5,
+    "alerts_in": 3,
+    "handled": 2,
+    "in_tray": 0,
+    "lost": [
+     "Side door at the depot forced open at 02:10"
+    ],
+    "errors_raised": 0
+   }
+  ]
+ },
+ "08:on": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "every alert has somebody's name on it",
+    "model_calls": 5,
+    "alerts_in": 3,
+    "handled": 2,
+    "in_tray": 1,
+    "lost": [],
+    "errors_raised": 0
+   },
+   {
+    "outcome": "every alert has somebody's name on it",
+    "model_calls": 5,
+    "alerts_in": 3,
+    "handled": 2,
+    "in_tray": 1,
+    "lost": [],
+    "errors_raised": 0
+   },
+   {
+    "outcome": "every alert has somebody's name on it",
+    "model_calls": 5,
+    "alerts_in": 3,
+    "handled": 2,
+    "in_tray": 1,
+    "lost": [],
+    "errors_raised": 0
+   },
+   {
+    "outcome": "every alert has somebody's name on it",
+    "model_calls": 5,
+    "alerts_in": 3,
+    "handled": 2,
+    "in_tray": 1,
+    "lost": [],
+    "errors_raised": 0
+   },
+   {
+    "outcome": "every alert has somebody's name on it",
+    "model_calls": 5,
+    "alerts_in": 3,
+    "handled": 2,
+    "in_tray": 1,
+    "lost": [],
+    "errors_raised": 0
+   }
+  ]
+ },
+ "09:off": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "released, with one area broken and every team's test green",
+    "model_calls": 4,
+    "own_tests_passed": 2,
+    "broken_at_the_join": [
+     "orders"
+    ],
+    "final_phone": "02079460018",
+    "memory_messages": 8,
+    "released": true
+   },
+   {
+    "outcome": "released, with one area broken and every team's test green",
+    "model_calls": 4,
+    "own_tests_passed": 2,
+    "broken_at_the_join": [
+     "orders"
+    ],
+    "final_phone": "02079460018",
+    "memory_messages": 8,
+    "released": true
+   },
+   {
+    "outcome": "released, with one area broken and every team's test green",
+    "model_calls": 4,
+    "own_tests_passed": 2,
+    "broken_at_the_join": [
+     "orders"
+    ],
+    "final_phone": "02079460018",
+    "memory_messages": 8,
+    "released": true
+   },
+   {
+    "outcome": "released, with one area broken and every team's test green",
+    "model_calls": 4,
+    "own_tests_passed": 2,
+    "broken_at_the_join": [
+     "orders"
+    ],
+    "final_phone": "02079460018",
+    "memory_messages": 8,
+    "released": true
+   },
+   {
+    "outcome": "released, with one area broken and every team's test green",
+    "model_calls": 4,
+    "own_tests_passed": 2,
+    "broken_at_the_join": [
+     "orders"
+    ],
+    "final_phone": "02079460018",
+    "memory_messages": 8,
+    "released": true
+   }
+  ]
+ },
+ "09:on": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "release held at the join",
+    "model_calls": 4,
+    "own_tests_passed": 2,
+    "broken_at_the_join": [
+     "orders"
+    ],
+    "final_phone": "02079460018",
+    "memory_messages": 8,
+    "released": false
+   },
+   {
+    "outcome": "release held at the join",
+    "model_calls": 4,
+    "own_tests_passed": 2,
+    "broken_at_the_join": [
+     "orders"
+    ],
+    "final_phone": "02079460018",
+    "memory_messages": 8,
+    "released": false
+   },
+   {
+    "outcome": "release held at the join",
+    "model_calls": 4,
+    "own_tests_passed": 2,
+    "broken_at_the_join": [
+     "orders"
+    ],
+    "final_phone": "02079460018",
+    "memory_messages": 8,
+    "released": false
+   },
+   {
+    "outcome": "release held at the join",
+    "model_calls": 4,
+    "own_tests_passed": 2,
+    "broken_at_the_join": [
+     "orders"
+    ],
+    "final_phone": "02079460018",
+    "memory_messages": 8,
+    "released": false
+   },
+   {
+    "outcome": "release held at the join",
+    "model_calls": 4,
+    "own_tests_passed": 2,
+    "broken_at_the_join": [
+     "orders"
+    ],
+    "final_phone": "02079460018",
+    "memory_messages": 8,
+    "released": false
+   }
+  ]
+ }
+}

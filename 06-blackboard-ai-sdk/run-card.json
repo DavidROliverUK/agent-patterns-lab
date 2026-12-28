@@ -1,0 +1,7 @@
+{
+ "owner": "Support operations lead",
+ "pass_mark": "Every ticket on the board is done",
+ "stops_at": "12 seconds, or an empty board",
+ "may_do": "Set a ticket category",
+ "trace": "board"
+}

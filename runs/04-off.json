@@ -1,0 +1,34 @@
+{
+ "demo": "04-verifier-pydantic-ai",
+ "run_id": "veri-1a2bbfb83cf",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Product content lead",
+  "pass_mark": "All five listed checks pass",
+  "stops_at": "3 rounds, then the content lead",
+  "may_do": "Write draft copy, never publish it",
+  "trace": "veri"
+ },
+ "model_calls": 2,
+ "outcome": "passed by a verifier with no pass mark, with the battery life missing",
+ "facts": {
+  "rounds": 1,
+  "approved": true,
+  "battery_life_stated": false
+ },
+ "events": [
+  {
+   "who": "writer 1",
+   "text": "Light your way on every trail. The Trailhead Head Torch delivers 350 lumens, enough to see the path ahead on early starts and evening walks. At just 78 g, it sits comfortably on your head for hours. IPX4 water resistance handles rain and splashes, and USB-C charging keeps it ready for your next adventure. Your first head torch, priced at 32 GBP."
+  },
+  {
+   "who": "verifier",
+   "text": "good=True. The copy is clear, concise, and persuasive. It leads with a benefit (\"Light your way on every trail\"), gives concrete specs (350 lumens, 78 g, IPX4, USB-C), and translates each spec into a practical outcome (seeing the path on early starts, comfort for hours, handling rain, staying charged). The closing line states the price (32 GBP) and a positioning hook. Minor optional suggestions: consider stating battery run time alongside the lumen figure, since lumens alone don't tell buyers how long the light lasts, and \"Your first head torch\" may read as aimed only at beginners, so confirm that is the intended audience. Otherwise, no errors or unclear phrasing."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "passed by a verifier with no pass mark, with the battery life missing"
+  }
+ ]
+}

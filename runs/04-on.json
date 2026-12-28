@@ -1,0 +1,56 @@
+{
+ "demo": "04-verifier-pydantic-ai",
+ "run_id": "veri-1a2bbfb83cf",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Product content lead",
+  "pass_mark": "All five listed checks pass",
+  "stops_at": "3 rounds, then the content lead",
+  "may_do": "Write draft copy, never publish it",
+  "trace": "veri"
+ },
+ "model_calls": 6,
+ "outcome": "round limit reached, sent to a person",
+ "facts": {
+  "rounds": 3,
+  "approved": false,
+  "still_failing": [
+   "states how long the battery lasts, in hours: The copy contains only a placeholder, 'Battery life: [insert runtime in hours from product data]', and gives no runtime. The spec sheet has no battery runtime either."
+  ]
+ },
+ "events": [
+  {
+   "who": "writer 1",
+   "text": "Light your way on every trail. The Trailhead head torch delivers 350 lumens, enough to see the path clearly after dusk. At just 78 g, it sits comfortably on your head for long walks. IPX4 water resistance handles rain and splashes, and USB-C charging keeps it simple to top up. Your first proper head torch, for just £32."
+  },
+  {
+   "who": "verifier",
+   "text": "3 of 5 pass. Fails: ['states how long the battery lasts, in hours: The copy never mentions battery life, and the spec sheet gives no battery runtime in hours.', 'every fact appears in the spec sheet: The copy adds claims not in the spec sheet: it says the torch lights the path \"clearly after dusk\" and \"sits comfortably on your head for long walks\", and calls it \"Your first proper head torch\". It also says IPX4 \"handles rain and splashes\", which goes beyond the sheet\\'s bare rating. The spec sheet does not support these.']"
+  },
+  {
+   "who": "writer 2",
+   "text": "Trailhead head torch: 350 lumens of light for your walks, weighing just 78 g. IPX4 water resistance means it can handle wet conditions, and USB-C charging makes topping it up easy. A simple, capable first head torch at £32."
+  },
+  {
+   "who": "verifier",
+   "text": "3 of 5 pass. Fails: ['states how long the battery lasts, in hours: The copy never mentions battery life or any runtime in hours. It only mentions lumens, weight, water resistance, charging and price.', \"every fact appears in the spec sheet: The copy says the torch is a 'simple, capable first head torch' and that IPX4 'means it can handle wet conditions' and is for 'your walks'. The spec sheet gives no claim that it is for beginners or walks, and the IPX4 interpretation is an added claim rather than a listed fact. The core specs (350 lumens, 78 g, IPX4, 32 GBP, USB-C) do match.\"]"
+  },
+  {
+   "who": "writer 3",
+   "text": "Trailhead head torch: 350 lumens of light in a 78 g body. IPX4 water resistance and USB-C charging. Battery life: [insert runtime in hours from product data]. Yours for £32."
+  },
+  {
+   "who": "verifier",
+   "text": "4 of 5 pass. Fails: [\"states how long the battery lasts, in hours: The copy contains only a placeholder, 'Battery life: [insert runtime in hours from product data]', and gives no runtime. The spec sheet has no battery runtime either.\"]"
+  },
+  {
+   "who": "ESCALATED",
+   "text": "to Product content lead: [\"states how long the battery lasts, in hours: The copy contains only a placeholder, 'Battery life: [insert runtime in hours from product data]', and gives no runtime. The spec sheet has no battery runtime either.\"]"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "round limit reached, sent to a person"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "demo": "08-message-bus-llamaindex",
+ "run_id": "bus-1a2bbfbbe39",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Security operations lead",
+  "pass_mark": "Every event is handled or in the unclaimed tray",
+  "stops_at": "End of the event list",
+  "may_do": "Open an investigation note",
+  "trace": "bus"
+ },
+ "model_calls": 5,
+ "outcome": "one alert vanished and the run reported success",
+ "facts": {
+  "alerts_in": 3,
+  "handled": 2,
+  "in_tray": 0,
+  "lost": [
+   "Side door at the depot forced open at 02:10"
+  ],
+  "errors_raised": 0
+ },
+ "events": [
+  {
+   "who": "router",
+   "text": "identity: Login from two countries within ten minutes"
+  },
+  {
+   "who": "router",
+   "text": "network: Outbound traffic from server 14 is nine times normal"
+  },
+  {
+   "who": "identity",
+   "text": "The first thing to check is whether the two logins belong to the same user account and whether the second location is plausible, such as a VPN, mobile carrier, or proxy, or whether it indicates impossible travel and possible credential compromise."
+  },
+  {
+   "who": "network",
+   "text": "The first thing to check is what is generating the traffic on server 14, meaning which processes and network connections are responsible, and whether the destination IPs and ports are known and expected, since a ninefold spike in outbound traffic can indicate data exfiltration, malware beaconing, or a compromised host."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "one alert vanished and the run reported success"
+  }
+ ]
+}

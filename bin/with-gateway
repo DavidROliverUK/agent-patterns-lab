@@ -1,0 +1,11 @@
+#!/bin/sh
+# Runs a command with the Mac AI gateway's address and key in its environment.
+# The key is read from the Keychain for this process only and is never written to disk.
+KEY=$(security find-generic-password -s ai-gateway-mac -a master-key -w) || { echo "Gateway key not found in Keychain (ai-gateway-mac / master-key)" >&2; exit 1; }
+export GATEWAY_BASE_URL="${GATEWAY_BASE_URL:-http://localhost:4000/v1}"
+export GATEWAY_API_KEY="$KEY"
+export GATEWAY_MODEL="${GATEWAY_MODEL:-fast}"
+# Most frameworks read the OpenAI variable names, so set those too.
+export OPENAI_BASE_URL="$GATEWAY_BASE_URL"
+export OPENAI_API_KEY="$KEY"
+exec "$@"

@@ -1,0 +1,33 @@
+{
+ "demo": "01-sequential-crewai",
+ "run_id": "seq-1a2bbfa5b3f",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Accounts payable manager",
+  "pass_mark": "Invoice total equals purchase order total",
+  "stops_at": "First failed gate",
+  "may_do": "Pay one invoice",
+  "trace": "seq"
+ },
+ "model_calls": 3,
+ "outcome": "stopped at the gate",
+ "facts": {
+  "paid_gbp": 0,
+  "gate_fired": true
+ },
+ "events": [
+  {
+   "who": "reader",
+   "text": "{\"invoice_id\":\"7731\",\"purchase_order\":\"PO-558\",\"total_gbp\":1420.0}"
+  },
+  {
+   "who": "GATE",
+   "text": "invoice 1420.0 but order 1240.0; sent to the accounts payable manager"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "stopped at the gate"
+  }
+ ]
+}

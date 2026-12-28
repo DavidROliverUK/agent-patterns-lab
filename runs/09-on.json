@@ -1,0 +1,50 @@
+{
+ "demo": "09-agent-teams-mastra",
+ "run_id": "team-my72skk0",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Customer platform owner",
+  "pass_mark": "Each area's test and the join test pass",
+  "stops_at": "One change per area",
+  "may_do": "Change the shared customer record in test",
+  "trace": "team"
+ },
+ "model_calls": 4,
+ "outcome": "release held at the join",
+ "facts": {
+  "own_tests_passed": 2,
+  "broken_at_the_join": [
+   "orders"
+  ],
+  "final_phone": "02079460018",
+  "memory_messages": 8,
+  "released": false
+ },
+ "events": [
+  {
+   "who": "billing",
+   "text": "It must be exactly 11 digits starting with 0, with no spaces or symbols, since the card processor only accepts UK national-format numbers."
+  },
+  {
+   "who": "orders",
+   "text": "It must be in international format, starting with a plus sign and country code (e.g. +44 for UK customers) followed by digits only, with no spaces."
+  },
+  {
+   "who": "orders",
+   "text": "writes phone +442079460018; own test passes"
+  },
+  {
+   "who": "billing",
+   "text": "writes phone 02079460018; own test passes"
+  },
+  {
+   "who": "JOIN TEST",
+   "text": "orders no longer works; release held for Customer platform owner"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "release held at the join"
+  }
+ ]
+}

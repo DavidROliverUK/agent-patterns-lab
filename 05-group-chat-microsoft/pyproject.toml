@@ -1,0 +1,5 @@
+[project]
+name = "lab-microsoft-agent-framework"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+dependencies = ["agent-framework-core==1.27.0", "agent-framework-openai==1.18.1", "agent-framework-orchestrations==1.4.2"]

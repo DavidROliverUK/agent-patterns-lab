@@ -1,0 +1,58 @@
+{
+ "demo": "06-blackboard-ai-sdk",
+ "run_id": "board-my72sadx",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Support operations lead",
+  "pass_mark": "Every ticket on the board is done",
+  "stops_at": "12 seconds, or an empty board",
+  "may_do": "Set a ticket category",
+  "trace": "board"
+ },
+ "model_calls": 6,
+ "outcome": "board cleared",
+ "facts": {
+  "done": 6,
+  "stuck": 0,
+  "seconds": 4.3
+ },
+ "events": [
+  {
+   "who": "agent-2",
+   "text": "claims ticket 2, then stops responding"
+  },
+  {
+   "who": "agent-3",
+   "text": "ticket 3 \"Please change my billing address\" -> account"
+  },
+  {
+   "who": "agent-3",
+   "text": "ticket 4 \"The zip broke on day two\" -> product fault"
+  },
+  {
+   "who": "agent-1",
+   "text": "ticket 1 \"My parcel never arrived\" -> delivery"
+  },
+  {
+   "who": "agent-3",
+   "text": "ticket 5 \"How do I export my data?\" -> how-to"
+  },
+  {
+   "who": "agent-3",
+   "text": "takes over ticket 2 from agent-2, whose claim expired"
+  },
+  {
+   "who": "agent-3",
+   "text": "ticket 2 \"The app logs me out every hour\" -> product fault"
+  },
+  {
+   "who": "agent-1",
+   "text": "ticket 6 \"I was charged twice\" -> billing"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "board cleared"
+  }
+ ]
+}

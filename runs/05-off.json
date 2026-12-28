@@ -1,0 +1,56 @@
+{
+ "demo": "05-group-chat-microsoft",
+ "run_id": "chat-1a2bbfc0dae",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Chief architect",
+  "pass_mark": "One recorded decision with a name on it",
+  "stops_at": "6 turns",
+  "may_do": "Give advice only",
+  "trace": "chat"
+ },
+ "model_calls": 6,
+ "outcome": "the chat ended; nobody was asked to decide",
+ "facts": {
+  "decision": null,
+  "messages": 6,
+  "readings": 12,
+  "final_positions": {
+   "engineer": "BUY",
+   "accountant": "BUY",
+   "operations": "BUY"
+  },
+  "agreed": true
+ },
+ "events": [
+  {
+   "who": "engineer",
+   "text": "BUILD, but only if split-shift support is a hard requirement, since a fifth of your staff can't be served by an off-the-shelf tool. Before committing 90k and six months, check whether the vendor's roadmap or a configuration workaround covers split shifts, because a 4-week buy that handles four-fifths of staff plus a stopgap for the rest may beat a 6-month build."
+  },
+  {
+   "who": "accountant",
+   "text": "BUY: over three years the subscription totals 90k, the same as the build, before counting the build's ongoing maintenance and six months of delay. Confirm with the vendor whether a workaround or roadmap covers split shifts, and only consider building if that fails and the gap is costly enough to justify the extra spend."
+  },
+  {
+   "who": "operations",
+   "text": "BUY, as the engineer and accountant both suggest, because it's live in 4 weeks and you're focused on being up before summer. Before signing, confirm with the vendor whether split shifts are on their roadmap or can be handled through a configuration workaround, and only consider building if that fails and the gap is costly enough to justify the extra spend."
+  },
+  {
+   "who": "engineer",
+   "text": "BUY, but only after the vendor confirms in writing that split shifts work through configuration or a dated roadmap item. If they can't, the buy leaves a fifth of staff on workarounds like spreadsheets, and that cost should be priced against the build before you sign."
+  },
+  {
+   "who": "accountant",
+   "text": "BUY, but only after the vendor confirms in writing that split shifts work through configuration or a dated roadmap item. If they can't, price the cost of a fifth of staff on spreadsheet workarounds against the 90k build before signing."
+  },
+  {
+   "who": "operations",
+   "text": "BUY, since it's live in 4 weeks and the others have converged on the same conclusion. Get the vendor's written answer on split shifts this week so we still have time to fall back to pricing the build if it fails."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "the chat ended; nobody was asked to decide"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "demo": "03-orchestrator-langgraph",
+ "run_id": "orch-my72qq5l",
+ "mode": "off",
+ "model": "fast",
+ "card": {
+  "owner": "Head of commercial reporting",
+  "pass_mark": "Every source is covered once and named in the report",
+  "stops_at": "One plan, three workers",
+  "may_do": "Read the three quarterly sources",
+  "trace": "orch"
+ },
+ "model_calls": 7,
+ "outcome": "6 of 9 source reads repeated another worker's",
+ "facts": {
+  "source_reads": 9,
+  "repeated": 6,
+  "sources_covered": 3
+ },
+ "events": [
+  {
+   "who": "worker B",
+   "text": "reads sales, costs, trends"
+  },
+  {
+   "who": "worker A",
+   "text": "reads sales, costs, trends"
+  },
+  {
+   "who": "worker C",
+   "text": "reads sales, costs, trends"
+  },
+  {
+   "who": "lead",
+   "text": "Q3 sales reached £4.1m, up 6% on Q2, with online accounting for 61% of orders (source: sales+costs+trends). Costs rose 11% to £3.3m, mostly due to higher freight (source: sales+costs+trends). Search interest in repair kits has doubled since June, while interest in tents has stayed flat (source: sales+costs+trends). All three entries carry the same source label and differ only in wording, so I've merged them. The third entry says \"freight\" without \"higher,\" which I've read as the same point."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "6 of 9 source reads repeated another worker's"
+  }
+ ]
+}

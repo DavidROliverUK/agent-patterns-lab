@@ -1,0 +1,54 @@
+{
+ "demo": "07-panel-google-adk",
+ "run_id": "panel-1a2bbfb9943",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Claims lead",
+  "pass_mark": "Four of five judges agree",
+  "stops_at": "One round",
+  "may_do": "Recommend, never pay",
+  "trace": "panel"
+ },
+ "model_calls": 5,
+ "outcome": "too close to call, sent to a person",
+ "facts": {
+  "pay": 2,
+  "refuse": 3,
+  "decided_by": "Claims lead"
+ },
+ "events": [
+  {
+   "who": "ombudsman",
+   "text": "refuse: The policy excludes items left unattended, and a phone left on a cafe table while the customer was at the counter about four metres away was very likely unattended, so an ombudsman would probably uphold the exclusion despite the prompt police report and clean claims history."
+  },
+  {
+   "who": "wording",
+   "text": "refuse: Under the exact policy wording, theft is covered except where the item was left unattended, and the phone was left on a cafe table while the customer was four metres away ordering at the counter, which is most naturally read as unattended, so the exclusion applies despite the prompt police report and clean claims history."
+  },
+  {
+   "who": "precedent",
+   "text": "refuse: Applying the policy's unattended-item exclusion consistently means a phone left on a cafe table while its owner is at a counter, even four metres away, is treated as unattended, just as similar claims would be, and the nine-year clean record does not change the category of the loss."
+  },
+  {
+   "who": "fraud",
+   "text": "pay: The claim shows no clear signs of fraud: the theft was reported to police within an hour, the customer has a clean nine-year claims history, and the account is plausible, though the item being left on an unattended table with the owner four metres away raises a coverage question under the unattended exclusion that should be checked against the policy wording."
+  },
+  {
+   "who": "fairness",
+   "text": "pay: A reasonable customer would expect a phone left on a cafe table while ordering four metres away at the counter to still be covered, since the customer stayed close, kept it in view, and was not meaningfully leaving it unattended, and the prompt police report and clean nine-year claims history further support payment."
+  },
+  {
+   "who": "COUNT",
+   "text": "pay 2, refuse 3"
+  },
+  {
+   "who": "ESCALATED",
+   "text": "3 to 2 is too close; Claims lead decides"
+  },
+  {
+   "who": "OUTCOME",
+   "text": "too close to call, sent to a person"
+  }
+ ]
+}

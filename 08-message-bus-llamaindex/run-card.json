@@ -1,0 +1,7 @@
+{
+ "owner": "Security operations lead",
+ "pass_mark": "Every event is handled or in the unclaimed tray",
+ "stops_at": "End of the event list",
+ "may_do": "Open an investigation note",
+ "trace": "bus"
+}

@@ -1,0 +1,52 @@
+{
+ "demo": "08-message-bus-llamaindex",
+ "run_id": "bus-1a2bbfbbe39",
+ "mode": "on",
+ "model": "fast",
+ "card": {
+  "owner": "Security operations lead",
+  "pass_mark": "Every event is handled or in the unclaimed tray",
+  "stops_at": "End of the event list",
+  "may_do": "Open an investigation note",
+  "trace": "bus"
+ },
+ "model_calls": 5,
+ "outcome": "every alert has somebody's name on it",
+ "facts": {
+  "alerts_in": 3,
+  "handled": 2,
+  "in_tray": 1,
+  "lost": [],
+  "errors_raised": 0
+ },
+ "events": [
+  {
+   "who": "router",
+   "text": "identity: Login from two countries within ten minutes"
+  },
+  {
+   "who": "router",
+   "text": "network: Outbound traffic from server 14 is nine times normal"
+  },
+  {
+   "who": "router",
+   "text": "no subscriber: Side door at the depot forced open at 02:10"
+  },
+  {
+   "who": "tray",
+   "text": "Side door at the depot forced open at 02:10. Waiting for Security operations lead"
+  },
+  {
+   "who": "identity",
+   "text": "The first thing to check is whether the two logins belong to the same user account and whether the second session is legitimate, such as a VPN, proxy, or mobile carrier IP, or a sign of credential compromise like impossible travel."
+  },
+  {
+   "who": "network",
+   "text": "The first thing to check is the destination and protocol of server 14's outbound traffic (who it is talking to, on which ports, and which process or service is generating it), because a ninefold spike is most often data exfiltration or a compromised host beaconing to a command-and-control server."
+  },
+  {
+   "who": "OUTCOME",
+   "text": "every alert has somebody's name on it"
+  }
+ ]
+}
