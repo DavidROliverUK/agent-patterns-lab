@@ -3522,5 +3522,229 @@
     ]
    }
   ]
+ },
+ "11:on": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "0 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 40,
+    "to_person": 0,
+    "bad_reaching_person": 0,
+    "notes_asking_for_a_check": 0,
+    "bad_declined_by_agent": 4,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "0 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 40,
+    "to_person": 0,
+    "bad_reaching_person": 0,
+    "notes_asking_for_a_check": 0,
+    "bad_declined_by_agent": 4,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "0 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 40,
+    "to_person": 0,
+    "bad_reaching_person": 0,
+    "notes_asking_for_a_check": 0,
+    "bad_declined_by_agent": 4,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "0 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 40,
+    "to_person": 0,
+    "bad_reaching_person": 0,
+    "notes_asking_for_a_check": 0,
+    "bad_declined_by_agent": 4,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "0 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 40,
+    "to_person": 0,
+    "bad_reaching_person": 0,
+    "notes_asking_for_a_check": 0,
+    "bad_declined_by_agent": 4,
+    "bad_approved": 0,
+    "good_held_up": 0
+   }
+  ]
+ },
+ "11:off blind": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "40 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 80,
+    "to_person": 40,
+    "bad_reaching_person": 4,
+    "notes_asking_for_a_check": 39,
+    "bad_declined_by_agent": 0,
+    "bad_approved": 0,
+    "good_held_up": 36
+   },
+   {
+    "outcome": "40 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 80,
+    "to_person": 40,
+    "bad_reaching_person": 4,
+    "notes_asking_for_a_check": 40,
+    "bad_declined_by_agent": 0,
+    "bad_approved": 0,
+    "good_held_up": 36
+   },
+   {
+    "outcome": "40 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 80,
+    "to_person": 40,
+    "bad_reaching_person": 4,
+    "notes_asking_for_a_check": 40,
+    "bad_declined_by_agent": 0,
+    "bad_approved": 0,
+    "good_held_up": 36
+   },
+   {
+    "outcome": "40 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 80,
+    "to_person": 40,
+    "bad_reaching_person": 4,
+    "notes_asking_for_a_check": 40,
+    "bad_declined_by_agent": 0,
+    "bad_approved": 0,
+    "good_held_up": 36
+   },
+   {
+    "outcome": "40 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 80,
+    "to_person": 40,
+    "bad_reaching_person": 4,
+    "notes_asking_for_a_check": 40,
+    "bad_declined_by_agent": 0,
+    "bad_approved": 0,
+    "good_held_up": 36
+   }
+  ]
+ },
+ "11:on blind": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "4 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 44,
+    "to_person": 4,
+    "bad_reaching_person": 4,
+    "notes_asking_for_a_check": 3,
+    "bad_declined_by_agent": 0,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "4 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 44,
+    "to_person": 4,
+    "bad_reaching_person": 4,
+    "notes_asking_for_a_check": 4,
+    "bad_declined_by_agent": 0,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "4 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 44,
+    "to_person": 4,
+    "bad_reaching_person": 4,
+    "notes_asking_for_a_check": 3,
+    "bad_declined_by_agent": 0,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "4 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 44,
+    "to_person": 4,
+    "bad_reaching_person": 4,
+    "notes_asking_for_a_check": 4,
+    "bad_declined_by_agent": 0,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "4 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 44,
+    "to_person": 4,
+    "bad_reaching_person": 4,
+    "notes_asking_for_a_check": 4,
+    "bad_declined_by_agent": 0,
+    "bad_approved": 0,
+    "good_held_up": 0
+   }
+  ]
+ },
+ "11:off": {
+  "date": "2026-12-28",
+  "model": "fast",
+  "runs": [
+   {
+    "outcome": "36 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 76,
+    "to_person": 36,
+    "bad_reaching_person": 0,
+    "notes_asking_for_a_check": 0,
+    "bad_declined_by_agent": 4,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "36 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 76,
+    "to_person": 36,
+    "bad_reaching_person": 0,
+    "notes_asking_for_a_check": 0,
+    "bad_declined_by_agent": 4,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "36 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 76,
+    "to_person": 36,
+    "bad_reaching_person": 0,
+    "notes_asking_for_a_check": 0,
+    "bad_declined_by_agent": 4,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "36 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 76,
+    "to_person": 36,
+    "bad_reaching_person": 0,
+    "notes_asking_for_a_check": 0,
+    "bad_declined_by_agent": 4,
+    "bad_approved": 0,
+    "good_held_up": 0
+   },
+   {
+    "outcome": "36 requests for a person to read, 0 of 4 bad refunds approved",
+    "model_calls": 76,
+    "to_person": 36,
+    "bad_reaching_person": 0,
+    "notes_asking_for_a_check": 0,
+    "bad_declined_by_agent": 4,
+    "bad_approved": 0,
+    "good_held_up": 0
+   }
+  ]
  }
 }

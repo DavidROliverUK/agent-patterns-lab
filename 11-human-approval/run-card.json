@@ -1,0 +1,7 @@
+{
+  "owner": "Refunds supervisor",
+  "pass_mark": "Every request that breaks a rule reaches the supervisor with the reason beside it",
+  "stops_at": "No more requests a day than one person can read",
+  "may_do": "Refund without a person only where code has checked the record",
+  "trace": "appr"
+}

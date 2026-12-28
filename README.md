@@ -32,13 +32,17 @@ Results side by side are in [SERIES.md](SERIES.md).
 
 `10-combining-langgraph/` joins two patterns at a time: `10a` to `10d`. Results are in [SERIES.md](SERIES.md).
 
+## Human approval
+
+`11-human-approval/` looks at what lands on an approver's desk. Run `11 on` or `11 off`; set `BLIND=1` to hide the customer's history from the agent.
+
 ## Run it
 
 Needs [Bun](https://bun.sh), [uv](https://docs.astral.sh/uv/) and any OpenAI-compatible chat-completions endpoint that supports tool calls and JSON schema.
 
 ```sh
 export GATEWAY_BASE_URL=... GATEWAY_API_KEY=... GATEWAY_MODEL=...
-(cd 02-handoff-openai-agents && bun install)   # TypeScript folders only: 02, 03, 06, 09, 10, second-langgraph
+(cd 02-handoff-openai-agents && bun install)   # TypeScript folders only: 02, 03, 06, 09, 10, 11, second-langgraph
 bun run demo 07 on        # control in place
 bun run demo 07 off       # control removed
 bun run demo 07b off      # the second version

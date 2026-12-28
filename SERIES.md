@@ -15,6 +15,7 @@ Each article takes one pattern, one failure and one control. Every demonstration
 | 8 | Blackboard | Agent Patterns 8: Everyone's Board, Nobody's Job | `06` Vercel AI SDK and SQLite | `06b` LangGraph | One ticket stuck, 5 of 5; in LangGraph no answers came back, 5 of 5 |
 | 9 | Group chat | Agent Patterns 9: A Meeting With No Chair | `05` Microsoft Agent Framework | `05b` LangGraph | No decision, 10 of 10 in both |
 | 10 | Combinations | Agent Patterns 10: Every Limit Held and the Money Still Left | `10a` to `10d` LangGraph | | See below |
+| 11 | Human approval | Agent Patterns 11: The Human in the Loop Is Asleep | `11` LangChain model calls, no graph | | See below |
 
 ## Combining patterns
 
@@ -26,6 +27,19 @@ Each article takes one pattern, one failure and one control. Every demonstration
 | `10d` | Group chat, then a panel | Judges read the meeting: unanimous in 12 of 20, paid 17 of 20 | Judges vote alone: unanimous in 0 of 20, paid 17 of 20 |
 
 In `10a` the check of the merged page says which rule failed and not which product, so it is a deliberately blunt version of that design.
+
+## What reaches the person who approves
+
+Forty refund requests, four of them bad. Five runs of each arm, and the queue was the same length every time.
+
+| Demo | Who sees what | For a person to read | Of those, bad |
+|---|---|---|---|
+| `11 off` | Agent sees the whole record; every request needs approval | 36 (the agent declined the 4 bad ones) | 0 |
+| `BLIND=1`, `11 off` | Agent lacks the customer's history; every request needs approval | 40, and 199 of 200 notes ask for something to be checked | 4 |
+| `BLIND=1`, `11 on` | The same agent, but code checks the record first | 4, each with the reason | 4 |
+| `11 on` | Agent sees the whole record and code checks it too | 0 | 0 |
+
+The "reader" in this demo is a model standing in for a supervisor who never tires. It is not evidence about people.
 
 ## The panel and its answer format
 
