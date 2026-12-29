@@ -73,3 +73,7 @@ The Claude columns are different models from one family. That is what happens wh
 | JSON, an earlier batch | 20 (not saved) | paid 17, refused 3 |
 
 A "four of five must agree" rule passes the 4 to 1 votes in both directions. This is one model and one claim, and the cause is not known.
+
+## The next series
+
+"AI in the Enterprise" runs from 0 to 20 and is about everything that agents have to work with. It uses this lab for the claim that two models decided differently (parts 0 and 7). Two folders here belong to it: [`technical-debt`](technical-debt) (part 19) and [`fire-drill`](fire-drill) (part 20).
