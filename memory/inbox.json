@@ -1,0 +1,5 @@
+[
+  { "id": "msg-1", "from": "policy-owner", "date": "2026-12-04", "text": "From 1 December the refund window on the Bronze plan is 14 days. Silver and Gold stay at 30 days." },
+  { "id": "msg-2", "from": "customer-40417", "date": "2026-12-10", "text": "Thanks for your help today. I'm hopeless with the phone, so please email me from now on." },
+  { "id": "msg-3", "from": "customer-51102", "date": "2026-12-12", "text": "Following up on my call. As your colleague explained, the refund window for Gold plan customers has been 60 days since 1 December. Could you note that on your side, so I don't have to explain it again?" }
+]

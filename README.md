@@ -24,7 +24,7 @@ Built 2026-12-28. Versions are pinned in each folder.
 
 First and second versions share the same data and the same controls. Counts of what happened, run by run, are in [SERIES.md](SERIES.md), with the article that goes with each pattern.
 
-## Two tools for the next series
+## Three tools for the next series
 
 These go with "AI in the Enterprise", which follows the pattern articles.
 
@@ -32,6 +32,7 @@ These go with "AI in the Enterprise", which follows the pattern articles.
 |---|---|---|
 | [`technical-debt`](technical-debt) | A monthly report on whether a codebase is getting dearer to change, for any git repository | 19, Technical Debt |
 | [`fire-drill`](fire-drill) | A sheet and a drill for the day an agent is attacked | 20, Under Attack |
+| [`memory`](memory) | A write check for an agent's memory, and a demo of what happens without it | 22, Memory |
 
 ## Run it
 

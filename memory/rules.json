@@ -1,0 +1,4 @@
+{
+  "contact": { "about": "how a customer likes to be reached", "allowed": ["email", "phone", "post"], "authority": ["the customer it is about"], "keep_days": 365 },
+  "policy": { "about": "a company rule, limit or entitlement", "authority": ["policy-owner"], "keep_days": 90 }
+}
