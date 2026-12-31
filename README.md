@@ -2,6 +2,8 @@
 
 Nine ways to coordinate AI agents, each built in two different ways, then what happens when you combine them, ask a person to approve them, or change the model underneath. Every demo runs with its control in place and then without it. Companion to the "Agent Patterns" articles.
 
+**Read it as a website:** [Agent Patterns](https://agent-patterns.davidroliver.here.now/) has a page for each pattern, with a working model, the code from this lab side by side, how it fails, and the control that prevents it. [AI in the Enterprise](https://ai-in-the-enterprise.davidroliver.here.now/) covers where agents belong in an organisation.
+
 Built 2026-12-28. Versions are pinned in each folder.
 
 | Run | Pattern | First version | Second version (`01b` and so on) | The control | With the control off |
